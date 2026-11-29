@@ -1,0 +1,1962 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Explore all BlogHub categories and discover articles across technology, programming, business, lifestyle and more.">
+
+    <meta name="theme-color"
+          content="#2563eb">
+
+    <title>Categories | BlogHub</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:wght@600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Global CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Responsive CSS -->
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- Category CSS -->
+    <link rel="stylesheet" href="css/category.css">
+</head>
+
+<body class="category-page">
+
+<!-- =========================================================
+     HEADER
+========================================================= -->
+
+<header class="site-header" id="siteHeader">
+
+    <div class="container header-container">
+
+        <!-- LOGO -->
+        <a href="index.html" class="site-logo">
+
+            <i class="fa-solid fa-pen-nib"></i>
+
+            <span>BlogHub</span>
+
+        </a>
+
+
+        <!-- DESKTOP NAVIGATION -->
+        <nav class="main-nav" id="mainNav">
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="blog.html">
+                Blogs
+            </a>
+
+            <a href="category.html" class="active">
+                Categories
+            </a>
+
+            <a href="author.html">
+                Authors
+            </a>
+
+            <a href="about.html">
+                About
+            </a>
+
+        </nav>
+
+
+        <!-- =====================================================
+             RIGHT SIDE HEADER ACTIONS
+        ====================================================== -->
+
+        <div class="header-actions">
+
+            <!-- SEARCH -->
+            <button type="button"
+                    class="header-icon-btn"
+                    id="searchToggle"
+                    aria-label="Search"
+                    title="Search">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+            </button>
+
+
+            <!-- THEME -->
+            <button type="button"
+                    class="header-icon-btn"
+                    id="themeToggle"
+                    aria-label="Toggle theme"
+                    title="Toggle theme">
+
+                <i class="fa-solid fa-moon"></i>
+
+            </button>
+
+
+            <!-- =================================================
+                 GUEST ACTIONS
+                 Visible when nobody is logged in
+            ================================================== -->
+
+            <div class="guest-header-actions"
+                 id="guestHeaderActions">
+
+                <a href="login.html"
+                   class="header-login">
+
+                    Sign In
+
+                </a>
+
+                <a href="login.html"
+                   class="btn btn-primary header-write">
+
+                    Start Writing
+
+                </a>
+
+            </div>
+
+
+            <!-- =================================================
+                 LOGGED-IN USER
+                 Hidden until login
+            ================================================== -->
+
+            <div class="header-user"
+                 id="headerUser"
+                 style="display:none;">
+
+                <button type="button"
+                        class="header-user-btn"
+                        id="headerUserBtn"
+                        aria-expanded="false"
+                        aria-haspopup="true">
+
+                    <img id="headerUserAvatar"
+                         src="assets/images/default-avatar.png"
+                         alt="Profile">
+
+                    <span id="headerUserName">
+                        User
+                    </span>
+
+                    <i class="fa-solid fa-chevron-down"></i>
+
+                </button>
+
+
+                <!-- USER DROPDOWN -->
+
+                <div class="header-user-dropdown"
+                     id="headerUserDropdown">
+
+                    <div class="header-user-dropdown-info">
+
+                        <img id="headerDropdownAvatar"
+                             src="assets/images/default-avatar.png"
+                             alt="Profile">
+
+                        <div>
+
+                            <strong id="headerDropdownName">
+                                User
+                            </strong>
+
+                            <span id="headerDropdownRole">
+                                User
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="header-dropdown-divider"></div>
+
+
+                    <a href="#"
+                       id="headerProfileLink">
+
+                        <i class="fa-regular fa-user"></i>
+
+                        <span>
+                            My Profile
+                        </span>
+
+                    </a>
+
+
+                    <a href="#"
+                       id="headerDashboardLink">
+
+                        <i class="fa-solid fa-gauge-high"></i>
+
+                        <span>
+                            Dashboard
+                        </span>
+
+                    </a>
+
+
+                    <a href="account.html"
+                       id="headerAccountLink">
+
+                        <i class="fa-solid fa-gear"></i>
+
+                        <span>
+                            Account Settings
+                        </span>
+
+                    </a>
+
+
+                    <div class="header-dropdown-divider"></div>
+
+
+                    <button type="button"
+                            id="headerLogout"
+                            class="header-logout">
+
+                        <i class="fa-solid fa-right-from-bracket"></i>
+
+                        <span>
+                            Logout
+                        </span>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- MOBILE MENU -->
+            <button type="button"
+                    class="mobile-menu-toggle"
+                    id="mobileMenuToggle"
+                    aria-label="Open menu"
+                    aria-expanded="false">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================================================
+         MOBILE NAVIGATION
+    ========================================================== -->
+
+    <div class="mobile-nav"
+         id="mobileNav">
+
+        <a href="index.html">
+            Home
+        </a>
+
+        <a href="blog.html">
+            Blogs
+        </a>
+
+        <a href="category.html"
+           class="active">
+
+            Categories
+
+        </a>
+
+        <a href="author.html">
+            Authors
+        </a>
+
+        <a href="about.html">
+            About
+        </a>
+
+
+        <div class="mobile-nav-actions"
+             id="mobileNavActions">
+
+            <a href="login.html"
+               class="header-login mobile-guest-action">
+
+                Sign In
+
+            </a>
+
+            <a href="login.html"
+               class="btn btn-primary mobile-guest-action">
+
+                Start Writing
+
+            </a>
+
+
+            <a href="user/profile.html"
+               class="btn btn-primary mobile-profile-action"
+               id="mobileProfileLink"
+               style="display:none;">
+
+                My Profile
+
+            </a>
+
+
+            <button type="button"
+                    class="mobile-logout-action"
+                    id="mobileLogout"
+                    style="display:none;">
+
+                Logout
+
+            </button>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+<!-- =========================================================
+     SEARCH OVERLAY
+========================================================= -->
+
+<div class="search-overlay"
+     id="searchOverlay"
+     aria-hidden="true">
+
+    <div class="search-overlay-inner">
+
+        <button type="button"
+                class="search-close"
+                id="searchClose"
+                aria-label="Close Search">
+
+            <i class="fa-solid fa-xmark"></i>
+
+        </button>
+
+
+        <form id="homeSearchForm"
+              class="search-form">
+
+            <label for="homeSearchInput">
+                Search BlogHub
+            </label>
+
+            <div class="search-input-wrap">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input type="search"
+                       id="homeSearchInput"
+                       placeholder="Search articles, authors, categories..."
+                       autocomplete="off">
+
+                <button type="submit"
+                        aria-label="Submit Search">
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+<!-- =========================================================
+     MAIN
+========================================================= -->
+
+<main>
+
+    <!-- HERO -->
+
+    <section class="category-hero">
+
+        <div class="container">
+
+            <div class="category-hero-content">
+
+                <span class="category-eyebrow">
+                    <i class="fa-solid fa-layer-group"></i>
+                    Explore BlogHub
+                </span>
+
+                <h1>
+                    Explore All Categories
+                </h1>
+
+                <p>
+                    Discover articles organized into carefully selected
+                    categories and find content that matches your interests.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CATEGORY CONTENT -->
+
+    <section class="category-section">
+
+        <div class="container">
+
+
+            <!-- TOOLBAR -->
+
+            <div class="category-toolbar">
+
+                <div class="category-search-box">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                    <input type="search"
+                           id="categorySearch"
+                           placeholder="Search categories..."
+                           autocomplete="off">
+
+                    <button type="button"
+                            id="categorySearchClear"
+                            class="category-search-clear"
+                            aria-label="Clear search"
+                            style="display:none;">
+
+                        <i class="fa-solid fa-xmark"></i>
+
+                    </button>
+
+                </div>
+
+
+                <div class="category-total">
+
+                    <span id="categoryTotalCount">
+                        0
+                    </span>
+
+                    <span>
+                        Categories
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- SELECTED CATEGORY -->
+
+            <div class="selected-category-bar"
+                 id="selectedCategoryBar"
+                 style="display:none;">
+
+                <div class="selected-category-info">
+
+                    <span class="selected-category-icon"
+                          id="selectedCategoryIcon">
+
+                        <i class="fa-solid fa-folder"></i>
+
+                    </span>
+
+                    <div>
+
+                        <small>
+                            Showing category
+                        </small>
+
+                        <strong id="selectedCategoryName">
+                            Category
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+                <button type="button"
+                        id="clearCategoryFilter"
+                        class="selected-category-clear">
+
+                    <i class="fa-solid fa-xmark"></i>
+
+                    Clear Filter
+
+                </button>
+
+            </div>
+
+
+            <!-- LOADING -->
+
+            <div class="category-loading"
+                 id="categoryLoading">
+
+                <div class="category-skeleton"></div>
+                <div class="category-skeleton"></div>
+                <div class="category-skeleton"></div>
+                <div class="category-skeleton"></div>
+                <div class="category-skeleton"></div>
+                <div class="category-skeleton"></div>
+
+            </div>
+
+
+            <!-- CATEGORY GRID -->
+
+            <div class="category-grid"
+                 id="categoryPageGrid">
+            </div>
+
+
+            <!-- EMPTY STATE -->
+
+            <div class="category-empty-state"
+                 id="categoryEmptyState"
+                 style="display:none;">
+
+                <div class="category-empty-icon">
+
+                    <i class="fa-solid fa-folder-open"></i>
+
+                </div>
+
+                <h2>
+                    No Categories Found
+                </h2>
+
+                <p id="categoryEmptyMessage">
+                    Try a different search term.
+                </p>
+
+                <button type="button"
+                        class="btn btn-primary"
+                        id="categoryEmptyReset">
+
+                    Show All Categories
+
+                </button>
+
+            </div>
+
+
+            <!-- SHOW MORE -->
+
+            <div class="category-show-more-wrap">
+
+                <button type="button"
+                        class="btn btn-secondary"
+                        id="categoryShowMore"
+                        style="display:none;">
+
+                    <span>
+                        Show More
+                    </span>
+
+                    <i class="fa-solid fa-chevron-down"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- =========================================================
+     FOOTER
+========================================================= -->
+
+<footer class="site-footer">
+
+    <div class="container">
+
+        <div class="footer-grid">
+
+
+            <div class="footer-brand">
+
+                <a href="index.html"
+                   class="site-logo">
+
+                    <i class="fa-solid fa-pen-nib"></i>
+
+                    <span>
+                        BlogHub
+                    </span>
+
+                </a>
+
+                <p>
+                    A modern blogging platform for readers,
+                    writers and creators.
+                </p>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>
+                    Explore
+                </h3>
+
+                <a href="blog.html">
+                    Blogs
+                </a>
+
+                <a href="category.html">
+                    Categories
+                </a>
+
+                <a href="author.html">
+                    Authors
+                </a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>
+                    Account
+                </h3>
+
+                <a href="login.html">
+                    Sign In
+                </a>
+
+                <a href="register.html">
+                    Create Account
+                </a>
+
+                <a href="account.html">
+                    Account
+                </a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>
+                    Create
+                </h3>
+
+                <a href="login.html">
+                    Start Writing
+                </a>
+
+                <a href="about.html">
+                    About BlogHub
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © <span id="currentYear"></span>
+                BlogHub. All rights reserved.
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<!-- =========================================================
+     CATEGORY JAVASCRIPT
+========================================================= -->
+
+<script>
+
+(function () {
+
+    "use strict";
+
+
+    /* =========================================================
+       STORAGE
+    ========================================================== */
+
+    const CATEGORIES_KEY = "blogHubCategories";
+    const POSTS_KEY = "blogHubPosts";
+
+
+    /* =========================================================
+       DEFAULT CATEGORIES
+    ========================================================== */
+
+    const defaultCategories = [
+
+        {
+            id: 1,
+            name: "Technology",
+            slug: "technology",
+            icon: "fa-solid fa-microchip",
+            description: "Latest technology, trends and innovations."
+        },
+
+        {
+            id: 2,
+            name: "Programming",
+            slug: "programming",
+            icon: "fa-solid fa-code",
+            description: "Programming languages, coding and development."
+        },
+
+        {
+            id: 3,
+            name: "Web Development",
+            slug: "web-development",
+            icon: "fa-solid fa-globe",
+            description: "Frontend, backend and modern web development."
+        },
+
+        {
+            id: 4,
+            name: "Artificial Intelligence",
+            slug: "artificial-intelligence",
+            icon: "fa-solid fa-robot",
+            description: "AI, machine learning and intelligent systems."
+        },
+
+        {
+            id: 5,
+            name: "Cybersecurity",
+            slug: "cybersecurity",
+            icon: "fa-solid fa-shield-halved",
+            description: "Security, privacy and protection in the digital world."
+        },
+
+        {
+            id: 6,
+            name: "Software",
+            slug: "software",
+            icon: "fa-solid fa-window-maximize",
+            description: "Software tools, applications and platforms."
+        },
+
+        {
+            id: 7,
+            name: "Mobile",
+            slug: "mobile",
+            icon: "fa-solid fa-mobile-screen-button",
+            description: "Mobile apps, smartphones and mobile technology."
+        },
+
+        {
+            id: 8,
+            name: "Cloud Computing",
+            slug: "cloud-computing",
+            icon: "fa-solid fa-cloud",
+            description: "Cloud platforms, infrastructure and services."
+        },
+
+        {
+            id: 9,
+            name: "Data Science",
+            slug: "data-science",
+            icon: "fa-solid fa-chart-column",
+            description: "Data analytics, visualization and data science."
+        },
+
+        {
+            id: 10,
+            name: "Business",
+            slug: "business",
+            icon: "fa-solid fa-briefcase",
+            description: "Business ideas, strategies and insights."
+        },
+
+        {
+            id: 11,
+            name: "Finance",
+            slug: "finance",
+            icon: "fa-solid fa-chart-line",
+            description: "Money, investing, markets and financial knowledge."
+        },
+
+        {
+            id: 12,
+            name: "Marketing",
+            slug: "marketing",
+            icon: "fa-solid fa-bullhorn",
+            description: "Digital marketing, branding and growth."
+        },
+
+        {
+            id: 13,
+            name: "Startup",
+            slug: "startup",
+            icon: "fa-solid fa-rocket",
+            description: "Startups, entrepreneurship and innovation."
+        },
+
+        {
+            id: 14,
+            name: "Productivity",
+            slug: "productivity",
+            icon: "fa-solid fa-bolt",
+            description: "Productivity systems, habits and useful tools."
+        },
+
+        {
+            id: 15,
+            name: "Career",
+            slug: "career",
+            icon: "fa-solid fa-briefcase",
+            description: "Career development, jobs and professional growth."
+        },
+
+        {
+            id: 16,
+            name: "Education",
+            slug: "education",
+            icon: "fa-solid fa-graduation-cap",
+            description: "Learning, education and academic resources."
+        },
+
+        {
+            id: 17,
+            name: "Science",
+            slug: "science",
+            icon: "fa-solid fa-flask",
+            description: "Science, research and discoveries."
+        },
+
+        {
+            id: 18,
+            name: "Health & Wellness",
+            slug: "health-wellness",
+            icon: "fa-solid fa-heart-pulse",
+            description: "Wellness, healthy living and lifestyle information."
+        },
+
+        {
+            id: 19,
+            name: "Lifestyle",
+            slug: "lifestyle",
+            icon: "fa-solid fa-leaf",
+            description: "Lifestyle, personal interests and everyday living."
+        },
+
+        {
+            id: 20,
+            name: "Travel",
+            slug: "travel",
+            icon: "fa-solid fa-plane",
+            description: "Travel guides, destinations and experiences."
+        },
+
+        {
+            id: 21,
+            name: "Food & Recipes",
+            slug: "food-recipes",
+            icon: "fa-solid fa-utensils",
+            description: "Recipes, cooking ideas and food stories."
+        },
+
+        {
+            id: 22,
+            name: "Photography",
+            slug: "photography",
+            icon: "fa-solid fa-camera",
+            description: "Photography tips, techniques and inspiration."
+        },
+
+        {
+            id: 23,
+            name: "Design",
+            slug: "design",
+            icon: "fa-solid fa-pen-ruler",
+            description: "UI, UX, graphic design and creative work."
+        },
+
+        {
+            id: 24,
+            name: "Entertainment",
+            slug: "entertainment",
+            icon: "fa-solid fa-film",
+            description: "Movies, music, entertainment and culture."
+        },
+
+        {
+            id: 25,
+            name: "Gaming",
+            slug: "gaming",
+            icon: "fa-solid fa-gamepad",
+            description: "Games, gaming technology and gaming culture."
+        },
+
+        {
+            id: 26,
+            name: "Sports",
+            slug: "sports",
+            icon: "fa-solid fa-futbol",
+            description: "Sports news, stories and analysis."
+        },
+
+        {
+            id: 27,
+            name: "Books & Reviews",
+            slug: "books-reviews",
+            icon: "fa-solid fa-book-open",
+            description: "Books, reading recommendations and reviews."
+        },
+
+        {
+            id: 28,
+            name: "Personal Development",
+            slug: "personal-development",
+            icon: "fa-solid fa-person-arrow-up-from-line",
+            description: "Self-improvement, confidence and personal growth."
+        },
+
+        {
+            id: 29,
+            name: "News & Updates",
+            slug: "news-updates",
+            icon: "fa-solid fa-newspaper",
+            description: "News, updates and important developments."
+        },
+
+        {
+            id: 30,
+            name: "Tutorials",
+            slug: "tutorials",
+            icon: "fa-solid fa-book-open-reader",
+            description: "Step-by-step guides and practical tutorials."
+        }
+
+    ];
+
+
+    /* =========================================================
+       ELEMENTS
+    ========================================================== */
+
+    const grid =
+        document.getElementById("categoryPageGrid");
+
+    const loading =
+        document.getElementById("categoryLoading");
+
+    const empty =
+        document.getElementById("categoryEmptyState");
+
+    const emptyMessage =
+        document.getElementById("categoryEmptyMessage");
+
+    const searchInput =
+        document.getElementById("categorySearch");
+
+    const searchClear =
+        document.getElementById("categorySearchClear");
+
+    const totalCount =
+        document.getElementById("categoryTotalCount");
+
+    const showMore =
+        document.getElementById("categoryShowMore");
+
+    const selectedBar =
+        document.getElementById("selectedCategoryBar");
+
+    const selectedName =
+        document.getElementById("selectedCategoryName");
+
+    const selectedIcon =
+        document.getElementById("selectedCategoryIcon");
+
+    const clearFilter =
+        document.getElementById("clearCategoryFilter");
+
+    const emptyReset =
+        document.getElementById("categoryEmptyReset");
+
+
+    /* =========================================================
+       STATE
+    ========================================================== */
+
+    let categories = [];
+    let posts = [];
+
+    let filteredCategories = [];
+
+    let showAll = false;
+
+    const INITIAL_LIMIT = 9;
+
+
+    /* =========================================================
+       SAFE JSON
+    ========================================================== */
+
+    function getStorageArray(key) {
+
+        try {
+
+            const data =
+                JSON.parse(localStorage.getItem(key));
+
+            return Array.isArray(data) ? data : [];
+
+        } catch (error) {
+
+            return [];
+
+        }
+
+    }
+
+
+    /* =========================================================
+       SLUG
+    ========================================================== */
+
+    function makeSlug(value) {
+
+        return String(value || "")
+            .toLowerCase()
+            .trim()
+            .replace(/&/g, "and")
+            .replace(/[^a-z0-9]+/g, "-")
+            .replace(/^-+|-+$/g, "");
+
+    }
+
+
+    /* =========================================================
+       GET CATEGORIES
+    ========================================================== */
+
+    function loadCategories() {
+
+        const stored =
+            getStorageArray(CATEGORIES_KEY);
+
+        if (!stored.length) {
+
+            return defaultCategories.map(item => ({
+                ...item
+            }));
+
+        }
+
+        return stored
+            .map((item, index) => {
+
+                const name =
+                    item.name ||
+                    item.categoryName ||
+                    item.title ||
+                    `Category ${index + 1}`;
+
+                return {
+
+                    id:
+                        item.id ??
+                        item.categoryId ??
+                        index + 1,
+
+                    name,
+
+                    slug:
+                        item.slug ||
+                        item.categorySlug ||
+                        makeSlug(name),
+
+                    icon:
+                        item.icon ||
+                        item.iconClass ||
+                        "fa-solid fa-folder",
+
+                    description:
+                        item.description ||
+                        "Explore articles in this category."
+
+                };
+
+            })
+            .filter(item => item.name);
+
+    }
+
+
+    /* =========================================================
+       POSTS
+    ========================================================== */
+
+    function loadPosts() {
+
+        return getStorageArray(POSTS_KEY);
+
+    }
+
+
+    /* =========================================================
+       PUBLISHED
+    ========================================================== */
+
+    function isPublished(post) {
+
+        return (
+            String(post.status || "").toLowerCase() === "published" ||
+            post.published === true ||
+            post.isPublished === true
+        );
+
+    }
+
+
+    /* =========================================================
+       CATEGORY POST COUNT
+    ========================================================== */
+
+    function getCategoryPostCount(category) {
+
+        return posts.filter(post => {
+
+            if (!isPublished(post)) {
+                return false;
+            }
+
+            const categoryId =
+                category.id;
+
+            const categoryName =
+                String(category.name).toLowerCase();
+
+            const categorySlug =
+                String(category.slug).toLowerCase();
+
+
+            const directValues = [
+
+                post.categoryId,
+                post.category_id,
+                post.categoryName,
+                post.category_name,
+                post.category,
+                post.categorySlug,
+                post.category_slug
+
+            ];
+
+
+            const directMatch =
+                directValues.some(value => {
+
+                    if (
+                        value === null ||
+                        value === undefined
+                    ) {
+                        return false;
+                    }
+
+                    const valueString =
+                        String(value)
+                        .toLowerCase()
+                        .trim();
+
+                    return (
+                        valueString ===
+                        String(categoryId).toLowerCase() ||
+
+                        valueString ===
+                        categoryName ||
+
+                        valueString ===
+                        categorySlug
+                    );
+
+                });
+
+
+            if (directMatch) {
+                return true;
+            }
+
+
+            const arrayFields = [
+
+                post.categories,
+                post.categoryIds,
+                post.category_ids,
+                post.categoryNames,
+                post.category_names
+
+            ];
+
+
+            return arrayFields.some(field => {
+
+                if (!Array.isArray(field)) {
+                    return false;
+                }
+
+                return field.some(value => {
+
+                    if (
+                        value === null ||
+                        value === undefined
+                    ) {
+                        return false;
+                    }
+
+                    const valueString =
+                        String(value)
+                        .toLowerCase()
+                        .trim();
+
+                    return (
+                        valueString ===
+                        String(categoryId).toLowerCase() ||
+
+                        valueString ===
+                        categoryName ||
+
+                        valueString ===
+                        categorySlug
+                    );
+
+                });
+
+            });
+
+        }).length;
+
+    }
+
+
+    /* =========================================================
+       RENDER
+    ========================================================== */
+
+    function renderCategories() {
+
+        loading.style.display = "none";
+
+        grid.innerHTML = "";
+
+        if (!filteredCategories.length) {
+
+            grid.style.display = "none";
+
+            empty.style.display = "block";
+
+            emptyMessage.textContent =
+                searchInput.value.trim()
+                    ? `No categories match "${searchInput.value.trim()}".`
+                    : "There are no categories to display.";
+
+            showMore.style.display = "none";
+
+            return;
+
+        }
+
+
+        grid.style.display = "grid";
+
+        empty.style.display = "none";
+
+
+        const visibleCategories =
+            showAll
+                ? filteredCategories
+                : filteredCategories.slice(0, INITIAL_LIMIT);
+
+
+        visibleCategories.forEach(category => {
+
+            const count =
+                getCategoryPostCount(category);
+
+
+            const card =
+                document.createElement("a");
+
+            card.className =
+                "category-card";
+
+            card.href =
+                `category.html?category=${encodeURIComponent(category.slug)}`;
+
+
+            card.innerHTML = `
+
+                <div class="category-card-icon">
+
+                    <i class="${category.icon}"></i>
+
+                </div>
+
+                <div class="category-card-content">
+
+                    <h3>
+                        ${escapeHTML(category.name)}
+                    </h3>
+
+                    <p>
+                        ${escapeHTML(category.description)}
+                    </p>
+
+                    <span class="category-card-meta">
+
+                        ${count}
+                        ${count === 1 ? "Article" : "Articles"}
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </span>
+
+                </div>
+
+            `;
+
+
+            grid.appendChild(card);
+
+        });
+
+
+        if (filteredCategories.length > INITIAL_LIMIT) {
+
+            showMore.style.display = "inline-flex";
+
+            showMore.querySelector("span").textContent =
+                showAll
+                    ? "Show Less"
+                    : "Show More";
+
+            showMore.querySelector("i").className =
+                showAll
+                    ? "fa-solid fa-chevron-up"
+                    : "fa-solid fa-chevron-down";
+
+        } else {
+
+            showMore.style.display = "none";
+
+        }
+
+    }
+
+
+    /* =========================================================
+       ESCAPE HTML
+    ========================================================== */
+
+    function escapeHTML(value) {
+
+        return String(value || "")
+            .replace(/&/g, "&amp;")
+            .replace(/</g, "&lt;")
+            .replace(/>/g, "&gt;")
+            .replace(/"/g, "&quot;")
+            .replace(/'/g, "&#039;");
+
+    }
+
+
+    /* =========================================================
+       SEARCH
+    ========================================================== */
+
+    function applySearch() {
+
+        const query =
+            searchInput.value
+                .trim()
+                .toLowerCase();
+
+
+        filteredCategories =
+            categories.filter(category => {
+
+                if (!query) {
+                    return true;
+                }
+
+                return (
+
+                    category.name
+                        .toLowerCase()
+                        .includes(query)
+
+                    ||
+
+                    category.description
+                        .toLowerCase()
+                        .includes(query)
+
+                    ||
+
+                    category.slug
+                        .toLowerCase()
+                        .includes(query)
+
+                );
+
+            });
+
+
+        showAll = Boolean(query);
+
+        searchClear.style.display =
+            query ? "flex" : "none";
+
+
+        totalCount.textContent =
+            filteredCategories.length;
+
+
+        renderCategories();
+
+    }
+
+
+    /* =========================================================
+       URL CATEGORY FILTER
+    ========================================================== */
+
+    function applyURLFilter() {
+
+        const params =
+            new URLSearchParams(window.location.search);
+
+        const slug =
+            params.get("category");
+
+
+        if (!slug) {
+
+            selectedBar.style.display = "none";
+
+            return;
+
+        }
+
+
+        const category =
+            categories.find(item =>
+                item.slug.toLowerCase() ===
+                slug.toLowerCase()
+            );
+
+
+        if (!category) {
+
+            selectedBar.style.display = "none";
+
+            return;
+
+        }
+
+
+        selectedBar.style.display = "flex";
+
+        selectedName.textContent =
+            category.name;
+
+        selectedIcon.innerHTML =
+            `<i class="${category.icon}"></i>`;
+
+
+        filteredCategories =
+            categories.filter(item =>
+                item.slug === category.slug
+            );
+
+
+        totalCount.textContent = "1";
+
+        showAll = true;
+
+        renderCategories();
+
+    }
+
+
+    /* =========================================================
+       CLEAR CATEGORY FILTER
+    ========================================================== */
+
+    function clearCategoryURL() {
+
+        const url =
+            new URL(window.location.href);
+
+        url.searchParams.delete("category");
+
+        window.history.replaceState({}, "", url);
+
+        selectedBar.style.display = "none";
+
+        searchInput.value = "";
+
+        applySearch();
+
+    }
+
+
+    /* =========================================================
+       SHOW MORE
+    ========================================================== */
+
+    showMore.addEventListener("click", function () {
+
+        showAll = !showAll;
+
+        renderCategories();
+
+    });
+
+
+    /* =========================================================
+       SEARCH EVENTS
+    ========================================================== */
+
+    searchInput.addEventListener("input", applySearch);
+
+
+    searchClear.addEventListener("click", function () {
+
+        searchInput.value = "";
+
+        applySearch();
+
+        searchInput.focus();
+
+    });
+
+
+    emptyReset.addEventListener("click", function () {
+
+        searchInput.value = "";
+
+        showAll = false;
+
+        applySearch();
+
+    });
+
+
+    clearFilter.addEventListener(
+        "click",
+        clearCategoryURL
+    );
+
+
+    /* =========================================================
+       THEME
+    ========================================================== */
+
+    const themeToggle =
+        document.getElementById("themeToggle");
+
+
+    function updateThemeIcon() {
+
+        const icon =
+            themeToggle?.querySelector("i");
+
+        if (!icon) {
+            return;
+        }
+
+
+        const dark =
+            document.documentElement.classList.contains("dark-mode") ||
+            document.body.classList.contains("dark-mode");
+
+
+        icon.className =
+            dark
+                ? "fa-solid fa-sun"
+                : "fa-solid fa-moon";
+
+    }
+
+
+    function loadTheme() {
+
+        const theme =
+            localStorage.getItem("blogHubTheme");
+
+
+        if (
+            theme === "dark" ||
+            theme === "light"
+        ) {
+
+            document.documentElement.classList.toggle(
+                "dark-mode",
+                theme === "dark"
+            );
+
+            document.body.classList.toggle(
+                "dark-mode",
+                theme === "dark"
+            );
+
+        }
+
+
+        updateThemeIcon();
+
+    }
+
+
+    if (themeToggle) {
+
+        themeToggle.addEventListener(
+            "click",
+            function () {
+
+                const dark =
+                    !document.documentElement.classList.contains(
+                        "dark-mode"
+                    );
+
+
+                document.documentElement.classList.toggle(
+                    "dark-mode",
+                    dark
+                );
+
+                document.body.classList.toggle(
+                    "dark-mode",
+                    dark
+                );
+
+
+                localStorage.setItem(
+                    "blogHubTheme",
+                    dark ? "dark" : "light"
+                );
+
+
+                updateThemeIcon();
+
+            }
+        );
+
+    }
+
+
+    /* =========================================================
+       SEARCH OVERLAY
+    ========================================================== */
+
+    const searchOverlay =
+        document.getElementById("searchOverlay");
+
+    const searchToggle =
+        document.getElementById("searchToggle");
+
+    const searchClose =
+        document.getElementById("searchClose");
+
+    const homeSearchForm =
+        document.getElementById("homeSearchForm");
+
+    const homeSearchInput =
+        document.getElementById("homeSearchInput");
+
+
+    function openSearch() {
+
+        searchOverlay.classList.add("active");
+
+        searchOverlay.setAttribute(
+            "aria-hidden",
+            "false"
+        );
+
+        setTimeout(() => {
+            homeSearchInput.focus();
+        }, 100);
+
+    }
+
+
+    function closeSearch() {
+
+        searchOverlay.classList.remove("active");
+
+        searchOverlay.setAttribute(
+            "aria-hidden",
+            "true"
+        );
+
+    }
+
+
+    if (searchToggle) {
+
+        searchToggle.addEventListener(
+            "click",
+            openSearch
+        );
+
+    }
+
+
+    if (searchClose) {
+
+        searchClose.addEventListener(
+            "click",
+            closeSearch
+        );
+
+    }
+
+
+    if (searchOverlay) {
+
+        searchOverlay.addEventListener(
+            "click",
+            function (event) {
+
+                if (event.target === searchOverlay) {
+                    closeSearch();
+                }
+
+            }
+        );
+
+    }
+
+
+    document.addEventListener(
+        "keydown",
+        function (event) {
+
+            if (event.key === "Escape") {
+                closeSearch();
+            }
+
+        }
+    );
+
+
+    if (homeSearchForm) {
+
+        homeSearchForm.addEventListener(
+            "submit",
+            function (event) {
+
+                event.preventDefault();
+
+
+                const query =
+                    homeSearchInput.value.trim();
+
+
+                if (!query) {
+                    return;
+                }
+
+
+                window.location.href =
+                    `search.html?q=${encodeURIComponent(query)}`;
+
+            }
+        );
+
+    }
+
+
+    /* =========================================================
+       MOBILE MENU
+    ========================================================== */
+
+    const mobileToggle =
+        document.getElementById("mobileMenuToggle");
+
+    const mobileNav =
+        document.getElementById("mobileNav");
+
+
+    if (mobileToggle && mobileNav) {
+
+        mobileToggle.addEventListener(
+            "click",
+            function () {
+
+                const open =
+                    mobileNav.classList.toggle("active");
+
+
+                mobileToggle.setAttribute(
+                    "aria-expanded",
+                    open ? "true" : "false"
+                );
+
+
+                mobileToggle.querySelector("i").className =
+                    open
+                        ? "fa-solid fa-xmark"
+                        : "fa-solid fa-bars";
+
+            }
+        );
+
+    }
+
+
+    /* =========================================================
+       YEAR
+    ========================================================== */
+
+    const year =
+        document.getElementById("currentYear");
+
+    if (year) {
+        year.textContent =
+            new Date().getFullYear();
+    }
+
+
+    /* =========================================================
+       HEADER SCROLL
+    ========================================================== */
+
+    const siteHeader =
+        document.getElementById("siteHeader");
+
+
+    window.addEventListener(
+        "scroll",
+        function () {
+
+            if (!siteHeader) {
+                return;
+            }
+
+            siteHeader.classList.toggle(
+                "scrolled",
+                window.scrollY > 10
+            );
+
+        }
+    );
+
+
+    /* =========================================================
+       STORAGE UPDATE
+    ========================================================== */
+
+    window.addEventListener(
+        "storage",
+        function (event) {
+
+            if (
+                event.key === CATEGORIES_KEY ||
+                event.key === POSTS_KEY
+            ) {
+
+                categories =
+                    loadCategories();
+
+                posts =
+                    loadPosts();
+
+                applySearch();
+
+                applyURLFilter();
+
+            }
+
+        }
+    );
+
+
+    /* =========================================================
+       INIT
+    ========================================================== */
+
+    function init() {
+
+        loadTheme();
+
+        categories =
+            loadCategories();
+
+        posts =
+            loadPosts();
+
+        filteredCategories =
+            [...categories];
+
+
+        totalCount.textContent =
+            categories.length;
+
+
+        renderCategories();
+
+        applyURLFilter();
+
+    }
+
+
+    init();
+
+})();
+
+</script>
+
+
+<!-- =========================================================
+     HEADER AUTH / PROFILE SYSTEM
+========================================================= -->
+
+<script src="js/header-auth.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Create your BlogHub account and start sharing your ideas."
+    >
+
+    <title>Create Account - BlogHub</title>
+
+    <!-- Google Fonts -->
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com"
+    >
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:wght@600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+    <!-- Authentication CSS -->
+    <link
+        rel="stylesheet"
+        href="css/auth.css"
+    >
+
+</head>
+
+<body>
+
+    <!-- =========================================
+         AUTH PAGE
+    ========================================== -->
+
+    <main class="auth-page">
+
+        <!-- Left Side -->
+        <section class="auth-brand-panel">
+
+            <div class="brand-content">
+
+                <a
+                    href="index.html"
+                    class="auth-logo"
+                >
+                    <span class="logo-icon">
+                        <i class="fa-solid fa-pen-nib"></i>
+                    </span>
+
+                    <span>Blog<span>Hub</span></span>
+                </a>
+
+                <div class="brand-message">
+
+                    <span class="brand-badge">
+                        <i class="fa-solid fa-users"></i>
+                        Join the community
+                    </span>
+
+                    <h1>
+                        Share your ideas.
+                        <br>
+                        Inspire the world.
+                    </h1>
+
+                    <p>
+                        Create your BlogHub account and become
+                        part of a growing community of writers,
+                        readers, and curious minds.
+                    </p>
+
+                </div>
+
+                <div class="brand-features">
+
+                    <div class="brand-feature">
+
+                        <span class="feature-icon">
+                            <i class="fa-solid fa-pen"></i>
+                        </span>
+
+                        <div>
+                            <strong>Write & Publish</strong>
+                            <p>
+                                Create and share your own articles.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <div class="brand-feature">
+
+                        <span class="feature-icon">
+                            <i class="fa-solid fa-book-open"></i>
+                        </span>
+
+                        <div>
+                            <strong>Discover Knowledge</strong>
+                            <p>
+                                Explore useful articles and ideas.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <div class="brand-feature">
+
+                        <span class="feature-icon">
+                            <i class="fa-solid fa-users"></i>
+                        </span>
+
+                        <div>
+                            <strong>Build Connections</strong>
+                            <p>
+                                Like, comment, bookmark and share.
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="brand-footer">
+                © <span id="brandYear"></span> BlogHub
+            </div>
+
+        </section>
+
+
+        <!-- Right Side -->
+        <section class="auth-form-panel">
+
+            <div class="auth-form-wrapper">
+
+                <div class="mobile-logo">
+
+                    <a
+                        href="index.html"
+                        class="auth-logo"
+                    >
+                        <span class="logo-icon">
+                            <i class="fa-solid fa-pen-nib"></i>
+                        </span>
+
+                        <span>Blog<span>Hub</span></span>
+                    </a>
+
+                </div>
+
+
+                <!-- Heading -->
+
+                <div class="auth-heading">
+
+                    <span class="heading-icon">
+                        <i class="fa-solid fa-user-plus"></i>
+                    </span>
+
+                    <h2>Create your account</h2>
+
+                    <p>
+                        Join BlogHub and start your journey today.
+                    </p>
+
+                </div>
+
+
+                <!-- Message -->
+
+                <div
+                    id="registerMessage"
+                    class="auth-message"
+                    role="alert"
+                    aria-live="polite"
+                ></div>
+
+
+                <!-- Register Form -->
+
+                <form
+                    id="registerForm"
+                    class="auth-form"
+                    novalidate
+                >
+
+                    <!-- Full Name -->
+
+                    <div class="form-group">
+
+                        <label for="registerName">
+                            Full Name
+                            <span>*</span>
+                        </label>
+
+                        <div class="input-wrapper">
+
+                            <i class="fa-regular fa-user"></i>
+
+                            <input
+                                type="text"
+                                id="registerName"
+                                name="name"
+                                placeholder="Enter your full name"
+                                autocomplete="name"
+                                maxlength="80"
+                                required
+                            >
+
+                        </div>
+
+                        <small
+                            class="field-error"
+                            id="nameError"
+                        ></small>
+
+                    </div>
+
+
+                    <!-- Username -->
+
+                    <div class="form-group">
+
+                        <label for="registerUsername">
+                            Username
+                            <span>*</span>
+                        </label>
+
+                        <div class="input-wrapper">
+
+                            <i class="fa-solid fa-at"></i>
+
+                            <input
+                                type="text"
+                                id="registerUsername"
+                                name="username"
+                                placeholder="Choose a username"
+                                autocomplete="username"
+                                maxlength="30"
+                                required
+                            >
+
+                        </div>
+
+                        <small
+                            class="field-hint"
+                        >
+                            3–30 characters. Letters, numbers and underscores only.
+                        </small>
+
+                        <small
+                            class="field-error"
+                            id="usernameError"
+                        ></small>
+
+                    </div>
+
+
+                    <!-- Email -->
+
+                    <div class="form-group">
+
+                        <label for="registerEmail">
+                            Email Address
+                            <span>*</span>
+                        </label>
+
+                        <div class="input-wrapper">
+
+                            <i class="fa-regular fa-envelope"></i>
+
+                            <input
+                                type="email"
+                                id="registerEmail"
+                                name="email"
+                                placeholder="Enter your email address"
+                                autocomplete="email"
+                                maxlength="120"
+                                required
+                            >
+
+                        </div>
+
+                        <small
+                            class="field-error"
+                            id="emailError"
+                        ></small>
+
+                    </div>
+
+
+                    <!-- Password -->
+
+                    <div class="form-group">
+
+                        <label for="registerPassword">
+                            Password
+                            <span>*</span>
+                        </label>
+
+                        <div class="input-wrapper">
+
+                            <i class="fa-solid fa-lock"></i>
+
+                            <input
+                                type="password"
+                                id="registerPassword"
+                                name="password"
+                                placeholder="Create a strong password"
+                                autocomplete="new-password"
+                                maxlength="100"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                class="password-toggle"
+                                data-target="registerPassword"
+                                aria-label="Show password"
+                            >
+                                <i class="fa-regular fa-eye"></i>
+                            </button>
+
+                        </div>
+
+                        <div class="password-strength">
+
+                            <div class="strength-bar">
+
+                                <span id="strengthBar"></span>
+
+                            </div>
+
+                            <span id="strengthText">
+                                Enter a password
+                            </span>
+
+                        </div>
+
+                        <small
+                            class="field-error"
+                            id="passwordError"
+                        ></small>
+
+                    </div>
+
+
+                    <!-- Confirm Password -->
+
+                    <div class="form-group">
+
+                        <label for="registerConfirmPassword">
+                            Confirm Password
+                            <span>*</span>
+                        </label>
+
+                        <div class="input-wrapper">
+
+                            <i class="fa-solid fa-shield-halved"></i>
+
+                            <input
+                                type="password"
+                                id="registerConfirmPassword"
+                                name="confirmPassword"
+                                placeholder="Confirm your password"
+                                autocomplete="new-password"
+                                maxlength="100"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                class="password-toggle"
+                                data-target="registerConfirmPassword"
+                                aria-label="Show password"
+                            >
+                                <i class="fa-regular fa-eye"></i>
+                            </button>
+
+                        </div>
+
+                        <small
+                            class="field-error"
+                            id="confirmPasswordError"
+                        ></small>
+
+                    </div>
+
+
+                    <!-- Role -->
+
+                    <div class="form-group">
+
+                        <label for="registerRole">
+                            Account Type
+                            <span>*</span>
+                        </label>
+
+                        <div class="input-wrapper select-wrapper">
+
+                            <i class="fa-solid fa-user-tag"></i>
+
+                            <select
+                                id="registerRole"
+                                name="role"
+                                required
+                            >
+
+                                <option
+                                    value="reader"
+                                    selected
+                                >
+                                    Reader / User
+                                </option>
+
+                                <option value="author">
+                                    Author / Writer
+                                </option>
+
+                            </select>
+
+                            <i class="fa-solid fa-chevron-down select-arrow"></i>
+
+                        </div>
+
+                        <small class="role-description">
+                            <span id="roleDescription">
+                                Read, explore, like, comment and bookmark articles.
+                            </span>
+                        </small>
+
+                    </div>
+
+
+                    <!-- Terms -->
+
+                    <div class="terms-group">
+
+                        <label class="checkbox-label">
+
+                            <input
+                                type="checkbox"
+                                id="termsCheckbox"
+                                required
+                            >
+
+                            <span class="custom-checkbox">
+                                <i class="fa-solid fa-check"></i>
+                            </span>
+
+                            <span>
+                                I agree to the
+                                <a href="#">
+                                    Terms & Conditions
+                                </a>
+                                and
+                                <a href="#">
+                                    Privacy Policy
+                                </a>.
+                            </span>
+
+                        </label>
+
+                        <small
+                            class="field-error"
+                            id="termsError"
+                        ></small>
+
+                    </div>
+
+
+                    <!-- Submit -->
+
+                    <button
+                        type="submit"
+                        id="registerButton"
+                        class="auth-submit-button"
+                    >
+
+                        <span class="button-text">
+                            Create Account
+                        </span>
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                        <span class="button-loader">
+                            <i class="fa-solid fa-spinner fa-spin"></i>
+                        </span>
+
+                    </button>
+
+                </form>
+
+
+                <!-- Login -->
+
+                <div class="auth-switch">
+
+                    <span>
+                        Already have an account?
+                    </span>
+
+                    <a href="login.html">
+                        Sign In
+                    </a>
+
+                </div>
+
+
+                <!-- Back -->
+
+                <a
+                    href="index.html"
+                    class="back-home"
+                >
+                    <i class="fa-solid fa-arrow-left"></i>
+                    Back to BlogHub
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Authentication JS -->
+    <script src="js/auth.js"></script>
+
+</body>
+</html>

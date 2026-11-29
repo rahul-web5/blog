@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="BlogHub Like and Unlike Demo"
+    >
+
+    <title>Like Post - BlogHub</title>
+
+    <!-- Google Font -->
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com"
+    >
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:wght@600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+    <!-- Main CSS -->
+    <link
+        rel="stylesheet"
+        href="css/style.css"
+    >
+
+    <!-- Like CSS -->
+    <link
+        rel="stylesheet"
+        href="css/likes.css"
+    >
+
+</head>
+
+<body>
+
+    <!-- ==============================
+         HEADER
+    =============================== -->
+
+    <header class="site-header">
+
+        <div class="container header-inner">
+
+            <a
+                href="index.html"
+                class="brand"
+            >
+
+                <span class="brand-icon">
+                    <i class="fa-solid fa-blog"></i>
+                </span>
+
+                <span class="brand-text">
+                    Blog<span>Hub</span>
+                </span>
+
+            </a>
+
+
+            <nav class="main-nav">
+
+                <a href="index.html">
+                    Home
+                </a>
+
+                <a href="blog.html">
+                    Blogs
+                </a>
+
+                <a href="category.html">
+                    Categories
+                </a>
+
+                <a href="author.html">
+                    Authors
+                </a>
+
+                <a href="about.html">
+                    About
+                </a>
+
+            </nav>
+
+
+            <div class="header-actions">
+
+                <a
+                    href="login.html"
+                    class="header-login"
+                    id="loginLink"
+                >
+                    Sign In
+                </a>
+
+                <a
+                    href="register.html"
+                    class="header-write"
+                    id="writeLink"
+                >
+                    Start Writing
+                </a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- ==============================
+         MAIN
+    =============================== -->
+
+    <main class="like-page">
+
+        <div class="container">
+
+            <div class="like-page-header">
+
+                <span class="page-badge">
+                    <i class="fa-solid fa-heart"></i>
+                    Blog Interaction
+                </span>
+
+                <h1>
+                    Like Your Favorite Posts
+                </h1>
+
+                <p>
+                    Like or unlike blog posts and keep your
+                    interaction saved with your BlogHub account.
+                </p>
+
+            </div>
+
+
+            <!-- ==============================
+                 POST CARD
+            =============================== -->
+
+            <article
+                class="like-post-card"
+                data-post-id="101"
+            >
+
+                <div class="like-post-image">
+
+                    <img
+                        src="assets/images/blog-1.jpg"
+                        alt="Introduction to Web Development"
+                    >
+
+                </div>
+
+
+                <div class="like-post-content">
+
+                    <span class="like-post-category">
+                        Web Development
+                    </span>
+
+
+                    <h2>
+                        Introduction to Web Development
+                    </h2>
+
+
+                    <p class="like-post-excerpt">
+
+                        Learn the basic concepts of web development
+                        and understand how HTML, CSS and JavaScript
+                        work together to create modern websites.
+
+                    </p>
+
+
+                    <div class="like-post-meta">
+
+                        <span>
+                            <i class="fa-regular fa-user"></i>
+                            Rahul Kumar Yadav
+                        </span>
+
+                        <span>
+                            <i class="fa-regular fa-calendar"></i>
+                            September 13, 2026
+                        </span>
+
+                    </div>
+
+
+                    <!-- LIKE BUTTON -->
+
+                    <div class="like-action-area">
+
+                        <button
+                            type="button"
+                            class="post-like-button"
+                            data-like-post="101"
+                            aria-label="Like this post"
+                            aria-pressed="false"
+                        >
+
+                            <i class="fa-regular fa-heart"></i>
+
+                            <span
+                                data-like-count
+                            >
+                                0
+                            </span>
+
+                            <span
+                                class="like-button-text"
+                            >
+                                Like
+                            </span>
+
+                        </button>
+
+
+                        <span
+                            class="like-status"
+                            data-like-status
+                        >
+                            You have not liked this post.
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- ==============================
+                 LOGIN MESSAGE
+            =============================== -->
+
+            <div
+                class="like-login-message"
+                id="likeLoginMessage"
+                hidden
+            >
+
+                <i class="fa-solid fa-lock"></i>
+
+                <div>
+
+                    <strong>
+                        Login Required
+                    </strong>
+
+                    <p>
+                        Please login to like or unlike this post.
+                    </p>
+
+                </div>
+
+                <a href="login.html">
+                    Login
+                </a>
+
+            </div>
+
+
+            <!-- ==============================
+                 INFORMATION
+            =============================== -->
+
+            <section class="like-info">
+
+                <div class="like-info-card">
+
+                    <i class="fa-solid fa-user-check"></i>
+
+                    <h3>
+                        All Users Can Like
+                    </h3>
+
+                    <p>
+                        Reader, Author and Admin users can like
+                        public BlogHub posts.
+                    </p>
+
+                </div>
+
+
+                <div class="like-info-card">
+
+                    <i class="fa-solid fa-database"></i>
+
+                    <h3>
+                        Saved in LocalStorage
+                    </h3>
+
+                    <p>
+                        Your like information remains available
+                        after refreshing the page.
+                    </p>
+
+                </div>
+
+
+                <div class="like-info-card">
+
+                    <i class="fa-solid fa-shield-heart"></i>
+
+                    <h3>
+                        Duplicate Like Protection
+                    </h3>
+
+                    <p>
+                        One user can like a particular post only
+                        one time until they unlike it.
+                    </p>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <!-- ==============================
+         FOOTER
+    =============================== -->
+
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <p>
+                ©
+                <span id="currentYear"></span>
+                BlogHub. All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ==============================
+         JAVASCRIPT
+    =============================== -->
+
+    <script src="js/main.js"></script>
+
+    <script src="js/auth.js"></script>
+
+    <script src="js/posts.js"></script>
+
+    <script src="js/likes.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,841 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="BlogHub — Discover insightful articles, explore topics, and connect with writers.">
+
+    <title>BlogHub — Discover. Read. Share.</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:wght@500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- BlogHub CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+<!-- =========================================================
+     HEADER
+========================================================= -->
+
+<header class="site-header">
+    <div class="container header-inner">
+
+        <!-- BRAND -->
+        <a href="index.html" class="brand" aria-label="BlogHub Home">
+            <span class="brand-icon">
+                <i class="fa-solid fa-blog"></i>
+            </span>
+            <span class="brand-text">Blog<span>Hub</span></span>
+        </a>
+
+        <!-- DESKTOP NAVIGATION -->
+        <nav class="main-nav" aria-label="Main navigation">
+            <a href="index.html" class="active">Home</a>
+            <a href="blog.html">Blogs</a>
+            <a href="category.html">Categories</a>
+            <a href="author.html">Authors</a>
+            <a href="about.html">About</a>
+        </nav>
+
+        <!-- HEADER ACTIONS -->
+        <div class="header-actions">
+
+            <button type="button"
+                    class="icon-button"
+                    id="searchToggle"
+                    aria-label="Search"
+                    title="Search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+
+            <button type="button"
+                    class="icon-button"
+                    id="themeToggle"
+                    aria-label="Toggle theme"
+                    title="Toggle theme">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+
+            <a href="login.html" class="header-login">Sign In</a>
+
+            <a href="login.html" class="btn btn-primary header-write">
+                <i class="fa-solid fa-pen"></i>
+                Start Writing
+            </a>
+
+            <!-- MOBILE MENU -->
+            <button type="button"
+                    class="mobile-menu-toggle"
+                    id="mobileMenuToggle"
+                    aria-label="Open menu"
+                    aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+        </div>
+    </div>
+
+    <!-- MOBILE NAV -->
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+        <a href="index.html" class="active">Home</a>
+        <a href="blog.html">Blogs</a>
+        <a href="category.html">Categories</a>
+        <a href="author.html">Authors</a>
+        <a href="about.html">About</a>
+
+        <a href="login.html" class="mobile-signin-link">Sign In</a>
+        <a href="login.html" class="mobile-write-link">Start Writing</a>
+    </nav>
+</header>
+
+<!-- =========================================================
+     SEARCH OVERLAY
+========================================================= -->
+
+<div class="search-overlay" id="searchOverlay" aria-hidden="true">
+    <div class="search-overlay-inner">
+
+        <button type="button"
+                class="search-close"
+                id="searchClose"
+                aria-label="Close search">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <span class="eyebrow">SEARCH BLOGHUB</span>
+
+        <h2>What would you like to read?</h2>
+
+        <form class="search-form" id="homeSearchForm">
+            <input type="search"
+                   id="homeSearchInput"
+                   placeholder="Search articles, topics, authors..."
+                   autocomplete="off">
+
+            <button type="submit">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                Search
+            </button>
+        </form>
+
+    </div>
+</div>
+
+<!-- =========================================================
+     MAIN CONTENT
+========================================================= -->
+
+<main>
+
+    <!-- HERO -->
+    <section class="hero-section">
+        <div class="container hero-grid">
+
+            <div class="hero-content">
+
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    Welcome to BlogHub
+                </div>
+
+                <h1>
+                    Ideas worth
+                    <span>reading.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Discover thoughtful articles, practical tutorials,
+                    inspiring stories, and useful ideas from writers
+                    across the BlogHub community.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="blog.html" class="btn btn-primary btn-large">
+                        <i class="fa-solid fa-compass"></i>
+                        Explore Articles
+                    </a>
+
+                    <a href="register.html" class="btn btn-secondary btn-large">
+                        <i class="fa-solid fa-user-plus"></i>
+                        Join BlogHub
+                    </a>
+                </div>
+
+                <div class="hero-stats">
+
+                    <div class="stat-item">
+                        <strong id="homeArticleCount">0</strong>
+                        <span>Articles</span>
+                    </div>
+
+                    <span class="stat-divider"></span>
+
+                    <div class="stat-item">
+                        <strong id="homeAuthorCount">4</strong>
+                        <span>Writers</span>
+                    </div>
+
+                    <span class="stat-divider"></span>
+
+                    <div class="stat-item">
+                        <strong id="homeCategoryCount">30</strong>
+                        <span>Topics</span>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- FEATURED ARTICLE -->
+            <article class="featured-card">
+
+                <a href="post.html"
+                   class="featured-image"
+                   id="featuredArticleLink">
+
+                    <img id="featuredArticleImage"
+                         src="assets/images/blog/featured.jpg"
+                         alt="Featured article"
+                         onerror="this.style.display='none'; this.parentElement.classList.add('image-fallback');">
+
+                    <span class="featured-label">
+                        <i class="fa-solid fa-star"></i>
+                        Featured
+                    </span>
+                </a>
+
+                <div class="featured-body">
+
+                    <span class="article-category" id="featuredArticleCategory">
+                        FEATURED ARTICLE
+                    </span>
+
+                    <h2>
+                        <a href="post.html" id="featuredArticleTitle">
+                            Build better ideas and share them with the world.
+                        </a>
+                    </h2>
+
+                    <p id="featuredArticleExcerpt">
+                        Explore useful ideas, practical knowledge,
+                        and thoughtful perspectives from the BlogHub community.
+                    </p>
+
+                    <div class="article-meta">
+
+                        <div class="author-mini">
+                            <img id="featuredAuthorImage"
+                                 src="assets/images/default-avatar.png"
+                                 alt="Author">
+
+                            <div>
+                                <strong id="featuredAuthorName">BlogHub Writer</strong>
+                                <span id="featuredArticleDate">Featured article</span>
+                            </div>
+                        </div>
+
+                        <button type="button"
+                                class="bookmark-button"
+                                data-post-id="featured"
+                                aria-label="Bookmark article">
+                            <i class="fa-regular fa-bookmark"></i>
+                        </button>
+
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- =====================================================
+         CATEGORIES
+    ====================================================== -->
+
+    <section class="section categories-section">
+        <div class="container">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-kicker">EXPLORE TOPICS</span>
+                    <h2>Find what interests you</h2>
+                    <p class="section-description">
+                        Explore categories and discover articles
+                        based on the topics you care about.
+                    </p>
+                </div>
+
+                <a href="category.html" class="text-link">
+                    View all categories
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <!-- CATEGORY TOOLS -->
+            <div class="home-category-tools">
+
+                <div class="home-category-search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="search"
+                           id="homeCategorySearch"
+                           placeholder="Search categories..."
+                           autocomplete="off">
+                </div>
+
+                <div class="home-category-count" id="homeCategoryCount">
+                    30 Categories
+                </div>
+            </div>
+
+            <!-- CATEGORY GRID -->
+            <div class="category-grid" id="homeCategoryGrid">
+                <div class="category-loading">
+                    <i class="fa-solid fa-spinner fa-spin category-loading-spinner"></i>
+                    Loading categories...
+                </div>
+            </div>
+
+            <!-- SHOW MORE -->
+            <div class="category-show-more" id="categoryShowMoreWrapper">
+                <button type="button"
+                        class="btn btn-secondary category-show-more-button"
+                        id="categoryShowMoreButton">
+                    <span>Show More</span>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- =====================================================
+         LATEST ARTICLES
+    ====================================================== -->
+
+    <section class="section latest-section">
+        <div class="container">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-kicker">LATEST ARTICLES</span>
+                    <h2>Fresh from the community</h2>
+                </div>
+
+                <a href="blog.html" class="text-link">
+                    View all articles
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <div class="article-grid" id="homeLatestArticles">
+
+                <!-- ARTICLE 1 -->
+                <article class="article-card">
+                    <a href="blog.html" class="article-image">
+                        <img src="assets/images/blog/web-development.jpg"
+                             alt="Web development"
+                             onerror="this.style.display='none'; this.parentElement.classList.add('image-fallback');">
+
+                        <span class="article-tag">WEB DEVELOPMENT</span>
+                    </a>
+
+                    <div class="article-card-body">
+                        <h3>
+                            <a href="blog.html">
+                                Building modern websites that people love
+                            </a>
+                        </h3>
+
+                        <p>
+                            Learn practical approaches for creating
+                            clean, responsive, and user-friendly websites.
+                        </p>
+
+                        <div class="article-footer">
+                            <div class="article-author">
+                                <img src="assets/images/default-avatar.png" alt="Author">
+                                <span>BlogHub Writer</span>
+                            </div>
+                            <span class="article-category">ARTICLE</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- ARTICLE 2 -->
+                <article class="article-card">
+                    <a href="blog.html" class="article-image">
+                        <img src="assets/images/blog/artificial-intelligence.jpg"
+                             alt="Artificial intelligence"
+                             onerror="this.style.display='none'; this.parentElement.classList.add('image-fallback');">
+
+                        <span class="article-tag">AI</span>
+                    </a>
+
+                    <div class="article-card-body">
+                        <h3>
+                            <a href="blog.html">
+                                Understanding artificial intelligence
+                            </a>
+                        </h3>
+
+                        <p>
+                            Explore the changing world of AI and understand
+                            how modern technologies are shaping our future.
+                        </p>
+
+                        <div class="article-footer">
+                            <div class="article-author">
+                                <img src="assets/images/default-avatar.png" alt="Author">
+                                <span>BlogHub Writer</span>
+                            </div>
+                            <span class="article-category">TECHNOLOGY</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- ARTICLE 3 -->
+                <article class="article-card">
+                    <a href="blog.html" class="article-image">
+                        <img src="assets/images/blog/productivity.jpg"
+                             alt="Productivity"
+                             onerror="this.style.display='none'; this.parentElement.classList.add('image-fallback');">
+
+                        <span class="article-tag">PRODUCTIVITY</span>
+                    </a>
+
+                    <div class="article-card-body">
+                        <h3>
+                            <a href="blog.html">
+                                Simple systems for better productivity
+                            </a>
+                        </h3>
+
+                        <p>
+                            Practical ideas to organize your work,
+                            improve focus, and make progress consistently.
+                        </p>
+
+                        <div class="article-footer">
+                            <div class="article-author">
+                                <img src="assets/images/default-avatar.png" alt="Author">
+                                <span>BlogHub Writer</span>
+                            </div>
+                            <span class="article-category">PRODUCTIVITY</span>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================
+         AUTHORS
+    ====================================================== -->
+
+    <section class="section authors-section">
+        <div class="container">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-kicker">MEET THE WRITERS</span>
+                    <h2>Popular Authors</h2>
+                    <p class="section-description">
+                        Meet writers from the BlogHub community
+                        and explore their latest work.
+                    </p>
+                </div>
+
+                <a href="author.html" class="text-link">
+                    Meet all authors
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <!-- AUTHOR TOOLS -->
+            <div class="home-author-tools">
+
+                <div class="home-author-search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="search"
+                           id="homeAuthorSearch"
+                           placeholder="Search authors..."
+                           autocomplete="off">
+                </div>
+
+                <div class="home-author-count" id="homeAuthorCount">
+                    4 Authors
+                </div>
+            </div>
+
+            <!-- AUTHORS GRID -->
+            <div class="authors-grid" id="homeAuthorsGrid">
+
+                <!-- AUTHOR 1: TECHNOLOGY -->
+                <article class="author-card" data-category="Technology">
+
+                    <div class="author-card-cover">
+                        <img src="assets/images/authors/author-1.jpg"
+                             alt="Aarav Sharma"
+                             onerror="this.src='assets/images/default-avatar.png'">
+                    </div>
+
+                    <div class="author-card-body">
+
+                        <div class="author-card-avatar">
+                            <img src="assets/images/authors/author-1.jpg"
+                                 alt="Aarav Sharma"
+                                 onerror="this.src='assets/images/default-avatar.png'">
+                        </div>
+
+                        <h3 class="author-card-name">Aarav Sharma</h3>
+                        <span class="author-card-category">Technology</span>
+
+                        <p class="author-card-bio">
+                            Exploring the latest technology trends,
+                            gadgets, and digital innovations.
+                        </p>
+
+                        <div class="author-card-stats">
+                            <span><i class="fa-solid fa-newspaper"></i> 24 Articles</span>
+                            <span><i class="fa-solid fa-eye"></i> 12.5K Views</span>
+                        </div>
+
+                        <a href="author-profile.html"
+                           class="btn btn-primary author-card-btn">
+                            View Profile
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- AUTHOR 2: ARTIFICIAL INTELLIGENCE -->
+                <article class="author-card" data-category="Artificial Intelligence">
+
+                    <div class="author-card-cover">
+                        <img src="assets/images/authors/author-2.jpg"
+                             alt="Priya Verma"
+                             onerror="this.src='assets/images/default-avatar.png'">
+                    </div>
+
+                    <div class="author-card-body">
+
+                        <div class="author-card-avatar">
+                            <img src="assets/images/authors/author-2.jpg"
+                                 alt="Priya Verma"
+                                 onerror="this.src='assets/images/default-avatar.png'">
+                        </div>
+
+                        <h3 class="author-card-name">Priya Verma</h3>
+                        <span class="author-card-category">Artificial Intelligence</span>
+
+                        <p class="author-card-bio">
+                            Writing about AI, machine learning, and the future
+                            of intelligent technology.
+                        </p>
+
+                        <div class="author-card-stats">
+                            <span><i class="fa-solid fa-newspaper"></i> 18 Articles</span>
+                            <span><i class="fa-solid fa-eye"></i> 9.8K Views</span>
+                        </div>
+
+                        <a href="author-profile.html"
+                           class="btn btn-primary author-card-btn">
+                            View Profile
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- AUTHOR 3: WEB DEVELOPMENT -->
+                <article class="author-card" data-category="Web Development">
+
+                    <div class="author-card-cover">
+                        <img src="assets/images/authors/author-3.jpg"
+                             alt="Rahul Kumar"
+                             onerror="this.src='assets/images/default-avatar.png'">
+                    </div>
+
+                    <div class="author-card-body">
+
+                        <div class="author-card-avatar">
+                            <img src="assets/images/authors/author-3.jpg"
+                                 alt="Rahul Kumar"
+                                 onerror="this.src='assets/images/default-avatar.png'">
+                        </div>
+
+                        <h3 class="author-card-name">Rahul Kumar</h3>
+                        <span class="author-card-category">Web Development</span>
+
+                        <p class="author-card-bio">
+                            Sharing practical tutorials on HTML, CSS,
+                            JavaScript, and modern web development.
+                        </p>
+
+                        <div class="author-card-stats">
+                            <span><i class="fa-solid fa-newspaper"></i> 32 Articles</span>
+                            <span><i class="fa-solid fa-eye"></i> 15.2K Views</span>
+                        </div>
+
+                        <a href="author-profile.html"
+                           class="btn btn-primary author-card-btn">
+                            View Profile
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- AUTHOR 4: PROGRAMMING -->
+                <article class="author-card" data-category="Programming">
+
+                    <div class="author-card-cover">
+                        <img src="assets/images/authors/author-4.jpg"
+                             alt="Aditya Singh"
+                             onerror="this.src='assets/images/default-avatar.png'">
+                    </div>
+
+                    <div class="author-card-body">
+
+                        <div class="author-card-avatar">
+                            <img src="assets/images/authors/author-4.jpg"
+                                 alt="Aditya Singh"
+                                 onerror="this.src='assets/images/default-avatar.png'">
+                        </div>
+
+                        <h3 class="author-card-name">Aditya Singh</h3>
+                        <span class="author-card-category">Programming</span>
+
+                        <p class="author-card-bio">
+                            Exploring programming languages, coding techniques,
+                            and problem-solving.
+                        </p>
+
+                        <div class="author-card-stats">
+                            <span><i class="fa-solid fa-newspaper"></i> 27 Articles</span>
+                            <span><i class="fa-solid fa-eye"></i> 11.4K Views</span>
+                        </div>
+
+                        <a href="author-profile.html"
+                           class="btn btn-primary author-card-btn">
+                            View Profile
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+
+            <!-- AUTHORS SHOW MORE -->
+            <div class="author-show-more" id="authorShowMoreWrapper">
+                <button type="button"
+                        class="btn btn-secondary author-show-more-button"
+                        id="authorShowMoreButton">
+                    <span>Show More Authors</span>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- =====================================================
+         COMMUNITY CTA
+    ====================================================== -->
+
+    <section class="community-section">
+        <div class="container">
+
+            <div class="community-card">
+
+                <div class="community-icon">
+                    <i class="fa-solid fa-pen-nib"></i>
+                </div>
+
+                <div class="community-content">
+                    <span class="section-kicker">JOIN THE COMMUNITY</span>
+
+                    <h2>Have something worth sharing?</h2>
+
+                    <p>
+                        Create your BlogHub account and share
+                        your knowledge, experiences, tutorials,
+                        and ideas with readers.
+                    </p>
+                </div>
+
+                <div class="community-actions">
+                    <a href="register.html" class="btn btn-light">
+                        <i class="fa-solid fa-user-plus"></i>
+                        Create Account
+                    </a>
+
+                    <a href="login.html" class="community-login">
+                        Already have an account? Sign in
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<!-- =========================================================
+     FOOTER
+========================================================= -->
+
+<footer class="site-footer">
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <!-- BRAND -->
+            <div class="footer-brand">
+
+                <a href="index.html" class="brand footer-logo">
+                    <span class="brand-icon">
+                        <i class="fa-solid fa-blog"></i>
+                    </span>
+
+                    <span class="brand-text">
+                        Blog<span>Hub</span>
+                    </span>
+                </a>
+
+                <p>
+                    A modern publishing community for
+                    discovering ideas, sharing knowledge,
+                    and connecting with writers.
+                </p>
+
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#" aria-label="X">
+                        <i class="fa-brands fa-x-twitter"></i>
+                    </a>
+
+                    <a href="#" aria-label="LinkedIn">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+
+                    <a href="#" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- EXPLORE -->
+            <div class="footer-column">
+                <h3>Explore</h3>
+                <a href="blog.html">Articles</a>
+                <a href="category.html">Categories</a>
+                <a href="author.html">Authors</a>
+                <a href="about.html">About</a>
+            </div>
+
+            <!-- RESOURCES -->
+            <div class="footer-column">
+                <h3>Resources</h3>
+                <a href="search.html">Search</a>
+                <a href="register.html">Join BlogHub</a>
+                <a href="login.html">Sign In</a>
+                <a href="about.html">Help &amp; Information</a>
+            </div>
+
+            <!-- ACCOUNT -->
+            <div class="footer-column">
+                <h3>Account</h3>
+                <a href="login.html">Dashboard</a>
+                <a href="login.html">Bookmarks</a>
+                <a href="blog.html">My Reading</a>
+                <a href="account.html">Account Settings</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>
+                © <span id="currentYear"></span>
+                BlogHub. All rights reserved.
+            </p>
+
+            <div>
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+            </div>
+        </div>
+
+    </div>
+</footer>
+
+<!-- =========================================================
+     JAVASCRIPT
+========================================================= -->
+
+<script src="js/main.js"></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const year = document.getElementById("currentYear");
+
+    if (year) {
+        year.textContent = new Date().getFullYear();
+    }
+
+    // Update author count
+    const authorGrid = document.getElementById("homeAuthorsGrid");
+    const authorCount = document.getElementById("homeAuthorCount");
+
+    if (authorGrid && authorCount) {
+        const cards = authorGrid.querySelectorAll(".author-card");
+        authorCount.textContent = cards.length + " Authors";
+    }
+
+    // Author search
+    const authorSearch = document.getElementById("homeAuthorSearch");
+
+    if (authorSearch && authorGrid) {
+        authorSearch.addEventListener("input", function () {
+            const query = this.value.trim().toLowerCase();
+            const cards = authorGrid.querySelectorAll(".author-card");
+            let visibleCount = 0;
+
+            cards.forEach(function (card) {
+                const text = card.textContent.toLowerCase();
+                const matches = text.includes(query);
+
+                card.style.display = matches ? "" : "none";
+
+                if (matches) {
+                    visibleCount++;
+                }
+            });
+
+            if (authorCount) {
+                authorCount.textContent = visibleCount + " Authors";
+            }
+        });
+    }
+});
+</script>
+
+</body>
+</html>

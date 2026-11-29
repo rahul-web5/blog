@@ -1,0 +1,2982 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        id="pageMetaDescription"
+        content="Read professional articles on BlogHub."
+    >
+
+    <meta
+        name="robots"
+        content="index, follow"
+    >
+
+    <title>Blog Post | BlogHub</title>
+
+
+    <!-- =====================================================
+         GOOGLE FONTS
+    ====================================================== -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600;8..60,700&display=swap"
+        rel="stylesheet"
+    >
+
+
+    <!-- =====================================================
+         FONT AWESOME
+    ====================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+
+    <!-- =====================================================
+         BLOGHUB CSS
+    ====================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="css/style.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="css/responsive.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="css/post.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="css/comments.css"
+    >
+
+</head>
+
+
+<body>
+
+
+<!-- =========================================================
+     READING PROGRESS
+========================================================= -->
+
+<div
+    class="post-reading-progress"
+    id="postReadingProgress"
+    aria-hidden="true"
+>
+
+    <span id="postReadingProgressBar"></span>
+
+</div>
+
+
+<!-- =========================================================
+     HEADER
+========================================================= -->
+
+<header class="site-header">
+
+    <div class="container header-container">
+
+
+        <!-- LOGO -->
+
+        <a
+            href="index.html"
+            class="site-logo"
+            aria-label="BlogHub Home"
+        >
+
+            <span class="logo-icon">
+                <i class="fa-solid fa-pen-nib"></i>
+            </span>
+
+            <span class="logo-text">
+                BlogHub
+            </span>
+
+        </a>
+
+
+        <!-- DESKTOP NAVIGATION -->
+
+        <nav
+            class="main-nav"
+            id="mainNav"
+            aria-label="Main navigation"
+        >
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a
+                href="blog.html"
+                class="active"
+            >
+                Blogs
+            </a>
+
+            <a href="category.html">
+                Categories
+            </a>
+
+            <a href="author.html">
+                Authors
+            </a>
+
+            <a href="about.html">
+                About
+            </a>
+
+        </nav>
+
+
+        <!-- HEADER ACTIONS -->
+
+        <div class="header-actions">
+
+
+            <!-- SEARCH -->
+
+            <a
+                href="search.html"
+                class="header-icon-button"
+                aria-label="Search"
+                title="Search"
+            >
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+            </a>
+
+
+            <!-- THEME -->
+
+            <button
+                type="button"
+                class="header-icon-button"
+                id="themeToggle"
+                aria-label="Toggle dark mode"
+                title="Toggle theme"
+            >
+
+                <i class="fa-solid fa-moon"></i>
+
+            </button>
+
+
+            <!-- AUTH -->
+
+            <div
+                class="header-auth"
+                id="headerAuth"
+            >
+
+                <a
+                    href="login.html"
+                    class="btn btn-outline"
+                    id="headerLoginButton"
+                >
+                    Sign In
+                </a>
+
+            </div>
+
+
+            <!-- MOBILE MENU -->
+
+            <button
+                type="button"
+                class="mobile-menu-toggle"
+                id="mobileMenuToggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+            >
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+<!-- =========================================================
+     MAIN
+========================================================= -->
+
+<main class="post-page">
+
+    <div class="container">
+
+
+        <!-- =================================================
+             BREADCRUMB
+        ================================================== -->
+
+        <nav
+            class="post-breadcrumb"
+            aria-label="Breadcrumb"
+        >
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <span>
+                <i class="fa-solid fa-chevron-right"></i>
+            </span>
+
+            <a href="blog.html">
+                Blogs
+            </a>
+
+            <span>
+                <i class="fa-solid fa-chevron-right"></i>
+            </span>
+
+            <span id="breadcrumbCurrent">
+                Article
+            </span>
+
+        </nav>
+
+
+        <!-- =================================================
+             POST CONTENT
+        ================================================== -->
+
+        <article
+            class="single-post"
+            id="singlePost"
+        >
+
+
+            <!-- =============================================
+                 POST HEADER
+            ============================================== -->
+
+            <header class="post-header">
+
+                <div
+                    class="post-category"
+                    id="postCategory"
+                >
+                    Technology
+                </div>
+
+
+                <h1
+                    class="post-title"
+                    id="postTitle"
+                >
+                    Loading article...
+                </h1>
+
+
+                <div class="post-meta">
+
+
+                    <div class="post-author-meta">
+
+                        <div
+                            class="post-author-avatar"
+                            id="postAuthorAvatar"
+                        >
+
+                            <img
+                                src="assets/images/default-avatar.png"
+                                alt="Author"
+                            >
+
+                        </div>
+
+
+                        <div class="post-author-details">
+
+                            <a
+                                href="#"
+                                id="postAuthorName"
+                                class="post-author-name"
+                            >
+                                Author
+                            </a>
+
+
+                            <div class="post-meta-secondary">
+
+                                <span id="postPublishDate">
+                                    —
+                                </span>
+
+                                <span class="meta-dot">
+                                    •
+                                </span>
+
+                                <span id="postReadingTime">
+                                    —
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="post-view-count">
+
+                        <i class="fa-regular fa-eye"></i>
+
+                        <span id="postViews">
+                            0
+                        </span>
+
+                        views
+
+                    </div>
+
+                </div>
+
+            </header>
+
+
+            <!-- =============================================
+                 FEATURED IMAGE
+            ============================================== -->
+
+            <figure
+                class="post-featured-image"
+                id="postFeaturedImageWrapper"
+            >
+
+                <img
+                    id="postFeaturedImage"
+                    src="assets/images/blog-1.jpg"
+                    alt="Blog article featured image"
+                >
+
+            </figure>
+
+
+            <!-- =============================================
+                 POST ACTION BAR
+            ============================================== -->
+
+            <div
+                class="post-action-bar"
+                id="postActionBar"
+            >
+
+
+                <!-- LIKE -->
+
+                <button
+                    type="button"
+                    class="post-action-button"
+                    id="postLikeButton"
+                    aria-pressed="false"
+                >
+
+                    <i class="fa-regular fa-heart"></i>
+
+                    <span id="postLikeCount">
+                        0
+                    </span>
+
+                    <span class="action-label">
+                        Like
+                    </span>
+
+                </button>
+
+
+                <!-- COMMENTS -->
+
+                <button
+                    type="button"
+                    class="post-action-button"
+                    id="postCommentsButton"
+                >
+
+                    <i class="fa-regular fa-comment"></i>
+
+                    <span id="postCommentCount">
+                        0
+                    </span>
+
+                    <span class="action-label">
+                        Comments
+                    </span>
+
+                </button>
+
+
+                <!-- BOOKMARK -->
+
+                <button
+                    type="button"
+                    class="post-action-button"
+                    id="postBookmarkButton"
+                    data-bookmark-post=""
+                    aria-pressed="false"
+                >
+
+                    <i class="fa-regular fa-bookmark"></i>
+
+                    <span class="action-label">
+                        Save
+                    </span>
+
+                </button>
+
+
+                <!-- SHARE -->
+
+                <button
+                    type="button"
+                    class="post-action-button"
+                    id="postShareButton"
+                >
+
+                    <i class="fa-solid fa-share-nodes"></i>
+
+                    <span class="action-label">
+                        Share
+                    </span>
+
+                </button>
+
+            </div>
+
+
+            <!-- =============================================
+                 ARTICLE CONTENT
+            ============================================== -->
+
+            <div
+                class="post-content-wrapper"
+                id="postContentWrapper"
+            >
+
+                <div
+                    class="post-content"
+                    id="postContent"
+                >
+
+                    <p>
+                        Loading article content...
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- =============================================
+                 TAGS
+            ============================================== -->
+
+            <div
+                class="post-tags-section"
+                id="postTagsSection"
+            >
+
+                <div class="post-tags-title">
+
+                    <i class="fa-solid fa-tags"></i>
+
+                    Tags
+
+                </div>
+
+
+                <div
+                    class="post-tags"
+                    id="postTags"
+                ></div>
+
+            </div>
+
+
+            <!-- =============================================
+                 AUTHOR BOX
+            ============================================== -->
+
+            <section
+                class="post-author-box"
+                id="postAuthorBox"
+            >
+
+                <div
+                    class="author-box-avatar"
+                    id="authorBoxAvatar"
+                >
+
+                    <img
+                        src="assets/images/default-avatar.png"
+                        alt="Author"
+                    >
+
+                </div>
+
+
+                <div class="author-box-content">
+
+                    <div class="author-box-label">
+                        Written by
+                    </div>
+
+
+                    <a
+                        href="#"
+                        id="authorBoxName"
+                        class="author-box-name"
+                    >
+                        Author
+                    </a>
+
+
+                    <p
+                        id="authorBoxBio"
+                        class="author-box-bio"
+                    >
+                        BlogHub author
+                    </p>
+
+
+                    <a
+                        href="#"
+                        id="authorBoxProfile"
+                        class="author-box-link"
+                    >
+
+                        View Author Profile
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+                </div>
+
+            </section>
+
+
+            <!-- =================================================
+                 COMMENTS SECTION
+            ================================================== -->
+
+            <section
+                class="comments-section"
+                id="commentsSection"
+            >
+
+
+                <!-- COMMENTS HEADER -->
+
+                <div class="comments-header">
+
+                    <div>
+
+                        <span class="section-eyebrow">
+                            Discussion
+                        </span>
+
+
+                        <h2
+                            id="commentsTitle"
+                            class="comments-title"
+                        >
+                            Comments
+                        </h2>
+
+                    </div>
+
+
+                    <div
+                        class="comments-count-badge"
+                        aria-label="Number of comments"
+                    >
+
+                        <i class="fa-regular fa-comment"></i>
+
+                        <span id="commentsTotal">
+                            0
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- =================================================
+                     LOGIN BOX
+                ================================================== -->
+
+                <div
+                    class="comment-login-box"
+                    id="commentLoginBox"
+                    hidden
+                >
+
+                    <div class="comment-login-icon">
+
+                        <i class="fa-regular fa-comments"></i>
+
+                    </div>
+
+
+                    <div class="comment-login-content">
+
+                        <h3>
+                            Join the discussion
+                        </h3>
+
+                        <p>
+                            Please sign in to share your thoughts.
+                        </p>
+
+                    </div>
+
+
+                    <a
+                        href="login.html"
+                        class="btn btn-primary"
+                    >
+                        Sign In
+                    </a>
+
+                </div>
+
+
+                <!-- =================================================
+                     COMMENT FORM
+                ================================================== -->
+
+                <div
+                    class="comment-form-box"
+                    id="commentFormBox"
+                    hidden
+                >
+
+                    <div class="comment-form-user">
+
+                        <img
+                            id="commentCurrentUserPhoto"
+                            src="assets/images/default-avatar.png"
+                            alt="Current user"
+                            class="comment-current-user-photo"
+                        >
+
+
+                        <div>
+
+                            <span class="comment-form-label">
+                                Commenting as
+                            </span>
+
+
+                            <strong
+                                id="commentCurrentUserName"
+                                class="comment-current-user-name"
+                            >
+                                User
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <form
+                        id="commentForm"
+                        data-post-id=""
+                        class="comment-form"
+                    >
+
+                        <div class="comment-input-wrapper">
+
+                            <textarea
+                                id="commentText"
+                                name="comment"
+                                rows="5"
+                                maxlength="2000"
+                                placeholder="Write your comment..."
+                                required
+                                aria-label="Write your comment"
+                            ></textarea>
+
+
+                            <div class="comment-input-footer">
+
+                                <span class="comment-character-count">
+                                    Maximum 2000 characters
+                                </span>
+
+
+                                <span
+                                    id="commentMessage"
+                                    class="comment-message"
+                                    aria-live="polite"
+                                ></span>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="comment-form-actions">
+
+                            <button
+                                type="submit"
+                                id="commentSubmitButton"
+                                class="btn btn-primary"
+                            >
+
+                                <i class="fa-regular fa-paper-plane"></i>
+
+                                Post Comment
+
+                            </button>
+
+                        </div>
+
+                    </form>
+
+                </div>
+
+
+                <!-- =================================================
+                     COMMENTS LIST
+                ================================================== -->
+
+                <div
+                    id="commentsList"
+                    class="comments-list"
+                >
+
+                    <div class="comments-loading">
+
+                        <i class="fa-solid fa-spinner fa-spin"></i>
+
+                        <span>
+                            Loading comments...
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- =================================================
+                 RELATED POSTS
+            ================================================== -->
+
+            <section
+                class="related-posts-section"
+                id="relatedPostsSection"
+            >
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <span class="section-eyebrow">
+                            Keep Reading
+                        </span>
+
+                        <h2>
+                            Related Articles
+                        </h2>
+
+                    </div>
+
+
+                    <a
+                        href="blog.html"
+                        class="section-link"
+                    >
+
+                        View All
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+                </div>
+
+
+                <div
+                    class="related-posts-grid"
+                    id="relatedPosts"
+                ></div>
+
+            </section>
+
+        </article>
+
+
+        <!-- =================================================
+             NOT FOUND
+        ================================================== -->
+
+        <section
+            class="post-not-found"
+            id="postNotFound"
+            hidden
+        >
+
+            <div class="not-found-icon">
+
+                <i class="fa-regular fa-file-circle-xmark"></i>
+
+            </div>
+
+
+            <h1>
+                Post Not Found
+            </h1>
+
+
+            <p>
+                The article you're looking for doesn't exist
+                or is no longer available.
+            </p>
+
+
+            <a
+                href="blog.html"
+                class="btn btn-primary"
+            >
+
+                <i class="fa-solid fa-arrow-left"></i>
+
+                Back to Blogs
+
+            </a>
+
+        </section>
+
+    </div>
+
+</main>
+
+
+<!-- =========================================================
+     SHARE MODAL
+========================================================= -->
+
+<div
+    class="share-modal"
+    id="shareModal"
+    hidden
+>
+
+    <div
+        class="share-modal-overlay"
+        id="shareModalOverlay"
+    ></div>
+
+
+    <div
+        class="share-modal-dialog"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="shareModalTitle"
+    >
+
+
+        <button
+            type="button"
+            class="share-modal-close"
+            id="shareModalClose"
+            aria-label="Close share dialog"
+        >
+
+            <i class="fa-solid fa-xmark"></i>
+
+        </button>
+
+
+        <div class="share-modal-header">
+
+            <div class="share-modal-icon">
+
+                <i class="fa-solid fa-share-nodes"></i>
+
+            </div>
+
+
+            <h2 id="shareModalTitle">
+                Share this article
+            </h2>
+
+
+            <p>
+                Share this article with your friends.
+            </p>
+
+        </div>
+
+
+        <div class="share-options">
+
+
+            <button
+                type="button"
+                class="share-option"
+                data-share-type="copy"
+            >
+
+                <i class="fa-solid fa-link"></i>
+
+                <span>
+                    Copy Link
+                </span>
+
+            </button>
+
+
+            <button
+                type="button"
+                class="share-option"
+                data-share-type="whatsapp"
+            >
+
+                <i class="fa-brands fa-whatsapp"></i>
+
+                <span>
+                    WhatsApp
+                </span>
+
+            </button>
+
+
+            <button
+                type="button"
+                class="share-option"
+                data-share-type="facebook"
+            >
+
+                <i class="fa-brands fa-facebook"></i>
+
+                <span>
+                    Facebook
+                </span>
+
+            </button>
+
+
+            <button
+                type="button"
+                class="share-option"
+                data-share-type="twitter"
+            >
+
+                <i class="fa-brands fa-x-twitter"></i>
+
+                <span>
+                    X
+                </span>
+
+            </button>
+
+        </div>
+
+
+        <div
+            class="share-copy-message"
+            id="shareCopyMessage"
+            aria-live="polite"
+        ></div>
+
+    </div>
+
+</div>
+
+
+<!-- =========================================================
+     FOOTER
+========================================================= -->
+
+<footer class="site-footer">
+
+    <div class="container footer-container">
+
+
+        <div class="footer-brand">
+
+            <a
+                href="index.html"
+                class="site-logo"
+            >
+
+                <span class="logo-icon">
+                    <i class="fa-solid fa-pen-nib"></i>
+                </span>
+
+                <span class="logo-text">
+                    BlogHub
+                </span>
+
+            </a>
+
+
+            <p>
+                A professional space for ideas,
+                knowledge and meaningful stories.
+            </p>
+
+        </div>
+
+
+        <div class="footer-links">
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="blog.html">
+                Blogs
+            </a>
+
+            <a href="category.html">
+                Categories
+            </a>
+
+            <a href="author.html">
+                Authors
+            </a>
+
+            <a href="about.html">
+                About
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <div class="container">
+
+            <p>
+
+                &copy;
+
+                <span id="currentYear"></span>
+
+                BlogHub. All rights reserved.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<!-- =========================================================
+     JAVASCRIPT
+========================================================= -->
+
+<script src="js/main.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/posts.js"></script>
+<script src="js/likes.js"></script>
+<script src="js/comments.js"></script>
+<script src="js/bookmarks.js"></script>
+
+<!-- =========================================================
+     STEP 6.1
+     COMMENT PERMISSION SYSTEM
+     
+     MUST LOAD BEFORE comments.js
+========================================================= -->
+
+<script src="js/comments-permissions.js"></script>
+
+
+<!-- =========================================================
+     STEP 6.2
+     MAIN COMMENT SYSTEM
+========================================================= -->
+
+<script src="js/comments.js"></script>
+
+<script src="js/bookmarks.js"></script>
+
+
+<!-- =========================================================
+     POST PAGE CONTROLLER
+========================================================= -->
+
+<script>
+
+(function () {
+
+    "use strict";
+
+
+    /* =====================================================
+       STORAGE
+    ===================================================== */
+
+    const POSTS_KEY = "blogHubPosts";
+
+    const USERS_KEY = "blogHubUsers";
+
+
+    function getJSON(key, fallback) {
+
+        try {
+
+            const value =
+                localStorage.getItem(key);
+
+
+            if (!value) {
+
+                return fallback;
+
+            }
+
+
+            const parsed =
+                JSON.parse(value);
+
+
+            return parsed ?? fallback;
+
+        } catch (error) {
+
+            console.error(
+                "BlogHub storage error:",
+                error
+            );
+
+            return fallback;
+
+        }
+
+    }
+
+
+    function getPosts() {
+
+        const posts =
+            getJSON(
+                POSTS_KEY,
+                []
+            );
+
+
+        return Array.isArray(posts)
+            ? posts
+            : [];
+
+    }
+
+
+    function getUsers() {
+
+        const users =
+            getJSON(
+                USERS_KEY,
+                []
+            );
+
+
+        return Array.isArray(users)
+            ? users
+            : [];
+
+    }
+
+
+    function normalizeId(value) {
+
+        if (
+            value === null ||
+            value === undefined
+        ) {
+
+            return "";
+
+        }
+
+
+        return String(value);
+
+    }
+
+
+    function escapeHTML(value) {
+
+        return String(value ?? "")
+
+            .replace(
+                /&/g,
+                "&amp;"
+            )
+
+            .replace(
+                /</g,
+                "&lt;"
+            )
+
+            .replace(
+                />/g,
+                "&gt;"
+            )
+
+            .replace(
+                /"/g,
+                "&quot;"
+            )
+
+            .replace(
+                /'/g,
+                "&#039;"
+            );
+
+    }
+
+
+    /* =====================================================
+       FIND CURRENT POST
+    ===================================================== */
+
+    function getRequestedPost() {
+
+        const params =
+            new URLSearchParams(
+                window.location.search
+            );
+
+
+        const requestedId =
+            params.get("id");
+
+
+        const requestedSlug =
+            params.get("slug");
+
+
+        const posts =
+            getPosts();
+
+
+        /*
+         * ID lookup
+         */
+
+        if (requestedId) {
+
+            const byId =
+                posts.find(
+                    post =>
+                        normalizeId(post.id) ===
+                        normalizeId(requestedId)
+                );
+
+
+            if (byId) {
+
+                return byId;
+
+            }
+
+        }
+
+
+        /*
+         * Slug lookup
+         */
+
+        if (requestedSlug) {
+
+            const bySlug =
+                posts.find(
+                    post =>
+                        String(
+                            post.slug || ""
+                        ).toLowerCase() ===
+                        String(
+                            requestedSlug
+                        ).toLowerCase()
+                );
+
+
+            if (bySlug) {
+
+                return bySlug;
+
+            }
+
+        }
+
+
+        return null;
+
+    }
+
+
+    /* =====================================================
+       PUBLIC POST CHECK
+    ===================================================== */
+
+    function isPublished(post) {
+
+        if (!post) {
+
+            return false;
+
+        }
+
+
+        return String(
+            post.status || ""
+        ).toLowerCase() === "published";
+
+    }
+
+
+    /* =====================================================
+       AUTHOR
+    ===================================================== */
+
+    function getPostAuthor(post) {
+
+        const users =
+            getUsers();
+
+
+        return users.find(
+            user =>
+                normalizeId(user.id) ===
+                normalizeId(post.authorId)
+        ) || null;
+
+    }
+
+
+    /* =====================================================
+       DATE
+    ===================================================== */
+
+    function formatDate(dateValue) {
+
+        if (!dateValue) {
+
+            return "Date unavailable";
+
+        }
+
+
+        const date =
+            new Date(dateValue);
+
+
+        if (
+            Number.isNaN(
+                date.getTime()
+            )
+        ) {
+
+            return String(dateValue);
+
+        }
+
+
+        return date.toLocaleDateString(
+            "en-IN",
+            {
+                day: "2-digit",
+                month: "long",
+                year: "numeric"
+            }
+        );
+
+    }
+
+
+    /* =====================================================
+       READING TIME
+    ===================================================== */
+
+    function calculateReadingTime(content) {
+
+        const temporary =
+            document.createElement(
+                "div"
+            );
+
+
+        temporary.innerHTML =
+            String(
+                content || ""
+            );
+
+
+        const text =
+            temporary.textContent ||
+            temporary.innerText ||
+            "";
+
+
+        const words =
+            text
+                .trim()
+                .split(/\s+/)
+                .filter(Boolean)
+                .length;
+
+
+        const minutes =
+            Math.max(
+                1,
+                Math.ceil(
+                    words / 200
+                )
+            );
+
+
+        return `${minutes} min read`;
+
+    }
+
+
+    /* =====================================================
+       FEATURED IMAGE
+    ===================================================== */
+
+    function renderFeaturedImage(post) {
+
+        const wrapper =
+            document.getElementById(
+                "postFeaturedImageWrapper"
+            );
+
+
+        const image =
+            document.getElementById(
+                "postFeaturedImage"
+            );
+
+
+        if (!wrapper || !image) {
+
+            return;
+
+        }
+
+
+        const imageSource =
+            post.featuredImage ||
+            "assets/images/blog-1.jpg";
+
+
+        image.src =
+            imageSource;
+
+
+        image.alt =
+            post.title ||
+            "BlogHub article";
+
+
+        image.onerror =
+            function () {
+
+                this.onerror = null;
+
+                this.src =
+                    "assets/images/blog-1.jpg";
+
+            };
+
+    }
+
+
+    /* =====================================================
+       TAGS
+    ===================================================== */
+
+    function renderTags(post) {
+
+        const container =
+            document.getElementById(
+                "postTags"
+            );
+
+
+        const section =
+            document.getElementById(
+                "postTagsSection"
+            );
+
+
+        if (!container || !section) {
+
+            return;
+
+        }
+
+
+        const tags =
+            Array.isArray(post.tags)
+                ? post.tags
+                : [];
+
+
+        if (!tags.length) {
+
+            section.hidden = true;
+
+            return;
+
+        }
+
+
+        section.hidden = false;
+
+
+        container.innerHTML =
+            tags
+                .map(
+                    tag => {
+
+                        const value =
+                            String(
+                                tag || ""
+                            ).trim();
+
+
+                        if (!value) {
+
+                            return "";
+
+                        }
+
+
+                        return `
+                            <a
+                                href="tag.html?tag=${encodeURIComponent(value)}"
+                                class="post-tag"
+                            >
+                                #${escapeHTML(value)}
+                            </a>
+                        `;
+
+                    }
+                )
+                .join("");
+
+    }
+
+
+    /* =====================================================
+       AUTHOR PROFILE URL
+    ===================================================== */
+
+    function getAuthorProfileURL(author) {
+
+        if (!author) {
+
+            return "author.html";
+
+        }
+
+
+        return `author/profile.html?id=${encodeURIComponent(
+            normalizeId(author.id)
+        )}`;
+
+    }
+
+
+    /* =====================================================
+       RENDER AUTHOR
+    ===================================================== */
+
+    function renderAuthor(post) {
+
+        const author =
+            getPostAuthor(post);
+
+
+        const fallbackName =
+            post.authorName ||
+            "BlogHub Author";
+
+
+        const authorName =
+            author?.name ||
+            author?.username ||
+            fallbackName;
+
+
+        const authorPhoto =
+            author?.profilePhoto ||
+            "assets/images/default-avatar.png";
+
+
+        const authorURL =
+            getAuthorProfileURL(
+                author
+            );
+
+
+        const authorNameElement =
+            document.getElementById(
+                "postAuthorName"
+            );
+
+
+        const authorAvatar =
+            document.querySelector(
+                "#postAuthorAvatar img"
+            );
+
+
+        const authorBoxName =
+            document.getElementById(
+                "authorBoxName"
+            );
+
+
+        const authorBoxAvatar =
+            document.querySelector(
+                "#authorBoxAvatar img"
+            );
+
+
+        const authorBoxProfile =
+            document.getElementById(
+                "authorBoxProfile"
+            );
+
+
+        const authorBoxBio =
+            document.getElementById(
+                "authorBoxBio"
+            );
+
+
+        if (authorNameElement) {
+
+            authorNameElement.textContent =
+                authorName;
+
+
+            authorNameElement.href =
+                authorURL;
+
+        }
+
+
+        if (authorAvatar) {
+
+            authorAvatar.src =
+                authorPhoto;
+
+
+            authorAvatar.alt =
+                authorName;
+
+        }
+
+
+        if (authorBoxName) {
+
+            authorBoxName.textContent =
+                authorName;
+
+
+            authorBoxName.href =
+                authorURL;
+
+        }
+
+
+        if (authorBoxAvatar) {
+
+            authorBoxAvatar.src =
+                authorPhoto;
+
+
+            authorBoxAvatar.alt =
+                authorName;
+
+        }
+
+
+        if (authorBoxProfile) {
+
+            authorBoxProfile.href =
+                authorURL;
+
+        }
+
+
+        if (authorBoxBio) {
+
+            authorBoxBio.textContent =
+                author?.bio ||
+                "BlogHub author and content creator.";
+
+        }
+
+    }
+
+
+    /* =====================================================
+       RENDER POST
+    ===================================================== */
+
+    function renderPost(post) {
+
+        const postTitle =
+            document.getElementById(
+                "postTitle"
+            );
+
+
+        const postCategory =
+            document.getElementById(
+                "postCategory"
+            );
+
+
+        const publishDate =
+            document.getElementById(
+                "postPublishDate"
+            );
+
+
+        const readingTime =
+            document.getElementById(
+                "postReadingTime"
+            );
+
+
+        const content =
+            document.getElementById(
+                "postContent"
+            );
+
+
+        const breadcrumb =
+            document.getElementById(
+                "breadcrumbCurrent"
+            );
+
+
+        if (postTitle) {
+
+            postTitle.textContent =
+                post.title ||
+                "Untitled Post";
+
+        }
+
+
+        if (postCategory) {
+
+            postCategory.textContent =
+                post.categoryName ||
+                post.category ||
+                "General";
+
+        }
+
+
+        if (publishDate) {
+
+            publishDate.textContent =
+                formatDate(
+                    post.publishDate ||
+                    post.createdAt
+                );
+
+        }
+
+
+        if (readingTime) {
+
+            readingTime.textContent =
+                calculateReadingTime(
+                    post.content
+                );
+
+        }
+
+
+        if (breadcrumb) {
+
+            breadcrumb.textContent =
+                post.title ||
+                "Article";
+
+        }
+
+
+        if (content) {
+
+            content.innerHTML =
+                post.content ||
+                "<p>No content available.</p>";
+
+        }
+
+
+        renderFeaturedImage(post);
+
+        renderTags(post);
+
+        renderAuthor(post);
+
+
+        /*
+         * Meta description
+         */
+
+        const metaDescription =
+            document.getElementById(
+                "pageMetaDescription"
+            );
+
+
+        if (metaDescription) {
+
+            metaDescription.content =
+                post.seoDescription ||
+                post.title ||
+                "Read this article on BlogHub.";
+
+        }
+
+
+        /*
+         * Browser title
+         */
+
+        document.title =
+            post.seoTitle ||
+            post.title ||
+            "Blog Post | BlogHub";
+
+
+        /*
+         * Comment form gets exact post ID.
+         */
+
+        const commentForm =
+            document.getElementById(
+                "commentForm"
+            );
+
+
+        if (commentForm) {
+
+            commentForm.dataset.postId =
+                String(
+                    post.id
+                );
+
+        }
+
+
+        /*
+         * Bookmark integration
+         */
+
+        const bookmarkButton =
+            document.getElementById(
+                "postBookmarkButton"
+            );
+
+
+        if (bookmarkButton) {
+
+            bookmarkButton.dataset.bookmarkPost =
+                String(
+                    post.id
+                );
+
+        }
+
+
+        /*
+         * Initial like count
+         */
+
+        const likeCount =
+            document.getElementById(
+                "postLikeCount"
+            );
+
+
+        if (likeCount) {
+
+            likeCount.textContent =
+                Number(
+                    post.likes || 0
+                );
+
+        }
+
+
+        /*
+         * Initial views
+         */
+
+        const views =
+            document.getElementById(
+                "postViews"
+            );
+
+
+        if (views) {
+
+            views.textContent =
+                Number(
+                    post.views || 0
+                );
+
+        }
+
+
+        /*
+         * Initial comment count
+         */
+
+        updateCommentCount(post.id);
+
+
+        /*
+         * Scroll to comments
+         */
+
+        const commentsButton =
+            document.getElementById(
+                "postCommentsButton"
+            );
+
+
+        if (commentsButton) {
+
+            commentsButton.onclick =
+                function () {
+
+                    const section =
+                        document.getElementById(
+                            "commentsSection"
+                        );
+
+
+                    section?.scrollIntoView({
+                        behavior: "smooth",
+                        block: "start"
+                    });
+
+                };
+
+        }
+
+
+        /*
+         * Increment view once per session.
+         */
+
+        registerPostView(post);
+
+
+        /*
+         * Related posts.
+         */
+
+        renderRelatedPosts(post);
+
+    }
+
+
+    /* =====================================================
+       COMMENT COUNT
+    ===================================================== */
+
+    function updateCommentCount(postId) {
+
+        if (
+            !window.BlogHubComments ||
+            typeof window.BlogHubComments.getCount !==
+                "function"
+        ) {
+
+            return;
+
+        }
+
+
+        const count =
+            window.BlogHubComments.getCount(
+                postId
+            );
+
+
+        const commentCount =
+            document.getElementById(
+                "postCommentCount"
+            );
+
+
+        const commentsTotal =
+            document.getElementById(
+                "commentsTotal"
+            );
+
+
+        if (commentCount) {
+
+            commentCount.textContent =
+                count;
+
+        }
+
+
+        if (commentsTotal) {
+
+            commentsTotal.textContent =
+                count;
+
+        }
+
+    }
+
+
+    /* =====================================================
+       VIEW COUNTER
+    ===================================================== */
+
+    function registerPostView(post) {
+
+        const sessionKey =
+            `blogHubViewedPost_${post.id}`;
+
+
+        if (
+            sessionStorage.getItem(
+                sessionKey
+            )
+        ) {
+
+            return;
+
+        }
+
+
+        sessionStorage.setItem(
+            sessionKey,
+            "true"
+        );
+
+
+        const posts =
+            getPosts();
+
+
+        const index =
+            posts.findIndex(
+                item =>
+                    normalizeId(item.id) ===
+                    normalizeId(post.id)
+            );
+
+
+        if (index === -1) {
+
+            return;
+
+        }
+
+
+        posts[index].views =
+            Number(
+                posts[index].views || 0
+            ) + 1;
+
+
+        localStorage.setItem(
+            POSTS_KEY,
+            JSON.stringify(posts)
+        );
+
+
+        const views =
+            document.getElementById(
+                "postViews"
+            );
+
+
+        if (views) {
+
+            views.textContent =
+                posts[index].views;
+
+        }
+
+    }
+
+
+    /* =====================================================
+       RELATED POSTS
+    ===================================================== */
+
+    function renderRelatedPosts(currentPost) {
+
+        const container =
+            document.getElementById(
+                "relatedPosts"
+            );
+
+
+        if (!container) {
+
+            return;
+
+        }
+
+
+        const posts =
+            getPosts()
+                .filter(
+                    post =>
+                        isPublished(post) &&
+                        normalizeId(post.id) !==
+                        normalizeId(
+                            currentPost.id
+                        )
+                );
+
+
+        let related =
+            posts.filter(
+                post => {
+
+                    const currentCategory =
+                        String(
+                            currentPost.categoryId ??
+                            currentPost.category ??
+                            ""
+                        ).toLowerCase();
+
+
+                    const postCategory =
+                        String(
+                            post.categoryId ??
+                            post.category ??
+                            ""
+                        ).toLowerCase();
+
+
+                    return (
+                        currentCategory &&
+                        postCategory &&
+                        currentCategory ===
+                        postCategory
+                    );
+
+                }
+            );
+
+
+        /*
+         * Fill remaining slots.
+         */
+
+        if (related.length < 3) {
+
+            const additional =
+                posts.filter(
+                    post =>
+                        !related.some(
+                            item =>
+                                normalizeId(
+                                    item.id
+                                ) ===
+                                normalizeId(
+                                    post.id
+                                )
+                        )
+                );
+
+
+            related =
+                related.concat(
+                    additional
+                );
+
+        }
+
+
+        related =
+            related.slice(
+                0,
+                3
+            );
+
+
+        if (!related.length) {
+
+            container.innerHTML = `
+                <div class="related-empty">
+                    <p>
+                        No related articles available.
+                    </p>
+                </div>
+            `;
+
+            return;
+
+        }
+
+
+        container.innerHTML =
+            related
+                .map(
+                    post => {
+
+                        const image =
+                            post.featuredImage ||
+                            "assets/images/blog-1.jpg";
+
+
+                        const category =
+                            post.categoryName ||
+                            post.category ||
+                            "General";
+
+
+                        return `
+                            <article class="related-post-card">
+
+                                <a
+                                    href="post.html?id=${encodeURIComponent(
+                                        post.id
+                                    )}"
+                                    class="related-post-image"
+                                >
+
+                                    <img
+                                        src="${escapeHTML(image)}"
+                                        alt="${escapeHTML(
+                                            post.title ||
+                                            "Blog post"
+                                        )}"
+                                        loading="lazy"
+                                        onerror="this.src='assets/images/blog-1.jpg'"
+                                    >
+
+                                </a>
+
+
+                                <div class="related-post-content">
+
+                                    <span class="related-post-category">
+                                        ${escapeHTML(category)}
+                                    </span>
+
+
+                                    <h3>
+
+                                        <a
+                                            href="post.html?id=${encodeURIComponent(
+                                                post.id
+                                            )}"
+                                        >
+                                            ${escapeHTML(
+                                                post.title ||
+                                                "Untitled Post"
+                                            )}
+                                        </a>
+
+                                    </h3>
+
+
+                                    <a
+                                        href="post.html?id=${encodeURIComponent(
+                                            post.id
+                                        )}"
+                                        class="related-post-link"
+                                    >
+
+                                        Read Article
+
+                                        <i class="fa-solid fa-arrow-right"></i>
+
+                                    </a>
+
+                                </div>
+
+                            </article>
+                        `;
+
+                    }
+                )
+                .join("");
+
+    }
+
+
+    /* =====================================================
+       SHARE SYSTEM
+    ===================================================== */
+
+    function setupShare(post) {
+
+        const shareButton =
+            document.getElementById(
+                "postShareButton"
+            );
+
+
+        const modal =
+            document.getElementById(
+                "shareModal"
+            );
+
+
+        const closeButton =
+            document.getElementById(
+                "shareModalClose"
+            );
+
+
+        const overlay =
+            document.getElementById(
+                "shareModalOverlay"
+            );
+
+
+        const copyMessage =
+            document.getElementById(
+                "shareCopyMessage"
+            );
+
+
+        if (!shareButton || !modal) {
+
+            return;
+
+        }
+
+
+        function openModal() {
+
+            modal.hidden = false;
+
+            document.body.classList.add(
+                "share-modal-open"
+            );
+
+        }
+
+
+        function closeModal() {
+
+            modal.hidden = true;
+
+            document.body.classList.remove(
+                "share-modal-open"
+            );
+
+        }
+
+
+        shareButton.onclick =
+            openModal;
+
+
+        closeButton?.addEventListener(
+            "click",
+            closeModal
+        );
+
+
+        overlay?.addEventListener(
+            "click",
+            closeModal
+        );
+
+
+        document.addEventListener(
+            "keydown",
+            function (event) {
+
+                if (
+                    event.key === "Escape" &&
+                    !modal.hidden
+                ) {
+
+                    closeModal();
+
+                }
+
+            }
+        );
+
+
+        modal
+            .querySelectorAll(
+                "[data-share-type]"
+            )
+            .forEach(
+                button => {
+
+                    button.addEventListener(
+                        "click",
+                        async function () {
+
+                            const type =
+                                this.dataset.shareType;
+
+
+                            const url =
+                                window.location.href;
+
+
+                            const title =
+                                post.title ||
+                                "BlogHub Article";
+
+
+                            if (
+                                type === "copy"
+                            ) {
+
+                                try {
+
+                                    await navigator
+                                        .clipboard
+                                        .writeText(
+                                            url
+                                        );
+
+
+                                    if (copyMessage) {
+
+                                        copyMessage.textContent =
+                                            "Link copied successfully.";
+
+                                    }
+
+                                } catch (error) {
+
+                                    window.prompt(
+                                        "Copy this link:",
+                                        url
+                                    );
+
+                                }
+
+
+                                return;
+
+                            }
+
+
+                            if (
+                                type === "whatsapp"
+                            ) {
+
+                                window.open(
+                                    `https://wa.me/?text=${encodeURIComponent(
+                                        title + " " + url
+                                    )}`,
+                                    "_blank",
+                                    "noopener,noreferrer"
+                                );
+
+
+                                return;
+
+                            }
+
+
+                            if (
+                                type === "facebook"
+                            ) {
+
+                                window.open(
+                                    `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(
+                                        url
+                                    )}`,
+                                    "_blank",
+                                    "noopener,noreferrer"
+                                );
+
+
+                                return;
+
+                            }
+
+
+                            if (
+                                type === "twitter"
+                            ) {
+
+                                window.open(
+                                    `https://twitter.com/intent/tweet?text=${encodeURIComponent(
+                                        title
+                                    )}&url=${encodeURIComponent(
+                                        url
+                                    )}`,
+                                    "_blank",
+                                    "noopener,noreferrer"
+                                );
+
+                            }
+
+                        }
+                    );
+
+                }
+            );
+
+    }
+
+
+    /* =====================================================
+       READING PROGRESS
+    ===================================================== */
+
+    function setupReadingProgress() {
+
+        const bar =
+            document.getElementById(
+                "postReadingProgressBar"
+            );
+
+
+        if (!bar) {
+
+            return;
+
+        }
+
+
+        function updateProgress() {
+
+            const article =
+                document.getElementById(
+                    "singlePost"
+                );
+
+
+            if (!article) {
+
+                return;
+
+            }
+
+
+            const rect =
+                article.getBoundingClientRect();
+
+
+            const articleTop =
+                window.scrollY +
+                rect.top;
+
+
+            const articleHeight =
+                article.offsetHeight;
+
+
+            const viewportHeight =
+                window.innerHeight;
+
+
+            const scrollable =
+                articleHeight -
+                viewportHeight;
+
+
+            if (scrollable <= 0) {
+
+                bar.style.width =
+                    "100%";
+
+                return;
+
+            }
+
+
+            const progress =
+                Math.min(
+                    100,
+                    Math.max(
+                        0,
+                        (
+                            window.scrollY -
+                            articleTop
+                        ) /
+                        scrollable *
+                        100
+                    )
+                );
+
+
+            bar.style.width =
+                `${progress}%`;
+
+        }
+
+
+        window.addEventListener(
+            "scroll",
+            updateProgress,
+            {
+                passive: true
+            }
+        );
+
+
+        window.addEventListener(
+            "resize",
+            updateProgress
+        );
+
+
+        updateProgress();
+
+    }
+
+
+    /* =====================================================
+       CHARACTER COUNTER
+    ===================================================== */
+
+    function setupCommentCharacterCounter() {
+
+        const textarea =
+            document.getElementById(
+                "commentText"
+            );
+
+
+        if (!textarea) {
+
+            return;
+
+        }
+
+
+        const footer =
+            textarea.parentElement
+                ?.querySelector(
+                    ".comment-character-count"
+                );
+
+
+        if (!footer) {
+
+            return;
+
+        }
+
+
+        function update() {
+
+            const remaining =
+                2000 -
+                textarea.value.length;
+
+
+            footer.textContent =
+                `${remaining} characters remaining`;
+
+        }
+
+
+        textarea.addEventListener(
+            "input",
+            update
+        );
+
+
+        update();
+
+    }
+
+
+    /* =====================================================
+       COMMENT CHANGE SYNC
+    ===================================================== */
+
+    function setupCommentCountSync() {
+
+
+        window.addEventListener(
+            "blogHubCommentChanged",
+            function () {
+
+                const post =
+                    getRequestedPost();
+
+
+                if (
+                    !post ||
+                    !window.BlogHubComments
+                ) {
+
+                    return;
+
+                }
+
+
+                updateCommentCount(
+                    post.id
+                );
+
+            }
+        );
+
+
+        window.addEventListener(
+            "storage",
+            function (event) {
+
+                if (
+                    event.key !==
+                    "blogHubComments"
+                ) {
+
+                    return;
+
+                }
+
+
+                const post =
+                    getRequestedPost();
+
+
+                if (!post) {
+
+                    return;
+
+                }
+
+
+                updateCommentCount(
+                    post.id
+                );
+
+            }
+        );
+
+    }
+
+
+    /* =====================================================
+       ERROR STATE
+    ===================================================== */
+
+    function showNotFound() {
+
+        const article =
+            document.getElementById(
+                "singlePost"
+            );
+
+
+        const notFound =
+            document.getElementById(
+                "postNotFound"
+            );
+
+
+        if (article) {
+
+            article.hidden = true;
+
+        }
+
+
+        if (notFound) {
+
+            notFound.hidden = false;
+
+        }
+
+
+        document.title =
+            "Post Not Found | BlogHub";
+
+    }
+
+
+    /* =====================================================
+       INIT
+    ===================================================== */
+
+    function init() {
+
+        const post =
+            getRequestedPost();
+
+
+        /*
+         * Only published posts are public.
+         */
+
+        if (
+            !post ||
+            !isPublished(post)
+        ) {
+
+            showNotFound();
+
+            return;
+
+        }
+
+
+        /*
+         * Render post.
+         */
+
+        renderPost(post);
+
+
+        /*
+         * Share.
+         */
+
+        setupShare(post);
+
+
+        /*
+         * Reading progress.
+         */
+
+        setupReadingProgress();
+
+
+        /*
+         * Comment character counter.
+         */
+
+        setupCommentCharacterCounter();
+
+
+        /*
+         * Comment count synchronization.
+         */
+
+        setupCommentCountSync();
+
+
+        /*
+         * Footer year.
+         */
+
+        const year =
+            document.getElementById(
+                "currentYear"
+            );
+
+
+        if (year) {
+
+            year.textContent =
+                new Date()
+                    .getFullYear();
+
+        }
+
+
+        /*
+         * Re-render comments after
+         * correct post ID is available.
+         */
+
+        if (
+            window.BlogHubComments &&
+            typeof window.BlogHubComments.render ===
+                "function"
+        ) {
+
+            window.BlogHubComments.render();
+
+        }
+
+    }
+
+
+    /* =====================================================
+       START
+    ===================================================== */
+
+    if (
+        document.readyState ===
+        "loading"
+    ) {
+
+        document.addEventListener(
+            "DOMContentLoaded",
+            init
+        );
+
+    } else {
+
+        init();
+
+    }
+
+})();
+
+</script>
+
+
+</body>
+
+</html>
+

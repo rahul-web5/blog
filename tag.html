@@ -1,0 +1,15 @@
+-- Insert a record
+INSERT INTO notes (title, description)
+VALUES ('Sample Note', 'Example description');
+
+-- Retrieve records
+SELECT * FROM notes;
+
+-- Update a record
+UPDATE notes
+SET title = 'Updated Note'
+WHERE id = 1;
+
+-- Delete a record
+DELETE FROM notes
+WHERE id = 1;

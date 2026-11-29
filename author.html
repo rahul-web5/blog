@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Meet BlogHub authors and discover their articles, stories, and ideas.">
+
+    <meta name="theme-color" content="#2563eb">
+
+    <title>Authors | BlogHub</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:wght@600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Global CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Responsive CSS -->
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- Authors CSS -->
+    <link rel="stylesheet" href="css/authors.css">
+
+</head>
+
+<body class="authors-page">
+
+<!-- =========================================================
+     HEADER — SAME AS CATEGORY.HTML
+========================================================= -->
+
+<header class="site-header" id="siteHeader">
+
+    <div class="container header-container">
+
+        <!-- LOGO -->
+        <a href="index.html" class="site-logo">
+            <i class="fa-solid fa-pen-nib"></i>
+            <span>BlogHub</span>
+        </a>
+
+        <!-- DESKTOP NAVIGATION -->
+        <nav class="main-nav" id="mainNav">
+
+            <a href="index.html">Home</a>
+
+            <a href="blog.html">Blogs</a>
+
+            <a href="category.html">Categories</a>
+
+            <a href="author.html" class="active">Authors</a>
+
+            <a href="about.html">About</a>
+
+        </nav>
+
+        <!-- HEADER ACTIONS -->
+        <div class="header-actions">
+
+            <!-- THEME TOGGLE -->
+            <button type="button"
+                    class="header-icon-btn"
+                    id="themeToggle"
+                    aria-label="Toggle theme"
+                    title="Toggle theme">
+
+                <i class="fa-solid fa-moon"></i>
+
+            </button>
+
+            <!-- GUEST ACTIONS -->
+            <div class="guest-header-actions"
+                 id="guestHeaderActions">
+
+                <a href="login.html" class="header-login">
+                    Sign In
+                </a>
+
+                <a href="login.html"
+                   class="btn btn-primary header-write">
+                    Start Writing
+                </a>
+
+            </div>
+
+            <!-- LOGGED-IN USER -->
+            <div class="header-user"
+                 id="headerUser"
+                 style="display:none;">
+
+                <button type="button"
+                        class="header-user-btn"
+                        id="headerUserBtn"
+                        aria-expanded="false"
+                        aria-haspopup="true">
+
+                    <img id="headerUserAvatar"
+                         src="assets/images/default-avatar.png"
+                         alt="Profile">
+
+                    <span id="headerUserName">User</span>
+
+                    <i class="fa-solid fa-chevron-down"></i>
+
+                </button>
+
+                <!-- USER DROPDOWN -->
+                <div class="header-user-dropdown"
+                     id="headerUserDropdown">
+
+                    <div class="header-user-dropdown-info">
+
+                        <img id="headerDropdownAvatar"
+                             src="assets/images/default-avatar.png"
+                             alt="Profile">
+
+                        <div>
+
+                            <strong id="headerDropdownName">
+                                User
+                            </strong>
+
+                            <span id="headerDropdownRole">
+                                User
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                    <div class="header-dropdown-divider"></div>
+
+                    <a href="#" id="headerProfileLink">
+
+                        <i class="fa-regular fa-user"></i>
+
+                        <span>My Profile</span>
+
+                    </a>
+
+                    <a href="#" id="headerDashboardLink">
+
+                        <i class="fa-solid fa-gauge-high"></i>
+
+                        <span>Dashboard</span>
+
+                    </a>
+
+                    <a href="account.html" id="headerAccountLink">
+
+                        <i class="fa-solid fa-gear"></i>
+
+                        <span>Account Settings</span>
+
+                    </a>
+
+                    <div class="header-dropdown-divider"></div>
+
+                    <button type="button"
+                            id="headerLogout"
+                            class="header-logout">
+
+                        <i class="fa-solid fa-right-from-bracket"></i>
+
+                        <span>Logout</span>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- MOBILE MENU -->
+            <button type="button"
+                    class="mobile-menu-toggle"
+                    id="mobileMenuToggle"
+                    aria-label="Open menu"
+                    aria-expanded="false">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- MOBILE NAVIGATION -->
+    <div class="mobile-nav" id="mobileNav">
+
+        <a href="index.html">Home</a>
+
+        <a href="blog.html">Blogs</a>
+
+        <a href="category.html">Categories</a>
+
+        <a href="author.html" class="active">Authors</a>
+
+        <a href="about.html">About</a>
+
+        <div class="mobile-nav-actions" id="mobileNavActions">
+
+            <a href="login.html"
+               class="header-login mobile-guest-action">
+                Sign In
+            </a>
+
+            <a href="login.html"
+               class="btn btn-primary mobile-guest-action">
+                Start Writing
+            </a>
+
+            <a href="user/profile.html"
+               class="btn btn-primary mobile-profile-action"
+               id="mobileProfileLink"
+               style="display:none;">
+                My Profile
+            </a>
+
+            <button type="button"
+                    class="mobile-logout-action"
+                    id="mobileLogout"
+                    style="display:none;">
+                Logout
+            </button>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+<!-- =========================================================
+     MAIN CONTENT
+========================================================= -->
+
+<main>
+
+    <!-- AUTHORS HERO -->
+    <section class="authors-hero">
+
+        <div class="container">
+
+            <div class="authors-hero-content">
+
+                <span class="authors-eyebrow">
+                    <i class="fa-solid fa-users"></i>
+                    OUR COMMUNITY
+                </span>
+
+                <h1>
+                    Meet Our <span>Authors</span>
+                </h1>
+
+                <p>
+                    Discover the talented writers behind BlogHub.
+                    Explore their stories, ideas, and experiences.
+                </p>
+
+                <div class="authors-hero-stats">
+
+                    <div class="hero-stat">
+                        <strong id="heroTotalAuthors">0</strong>
+                        <span>Authors</span>
+                    </div>
+
+                    <div class="hero-stat">
+                        <strong id="heroTotalPosts">0</strong>
+                        <span>Articles</span>
+                    </div>
+
+                    <div class="hero-stat">
+                        <strong id="heroActiveAuthors">0</strong>
+                        <span>Active Writers</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         AUTHORS SECTION
+    ====================================================== -->
+
+    <section class="authors-section">
+
+        <div class="container">
+
+            <!-- SECTION HEADING -->
+            <div class="authors-section-heading">
+
+                <div>
+
+                    <span class="section-eyebrow">
+                        THE PEOPLE BEHIND THE STORIES
+                    </span>
+
+                    <h2>Explore Our Writers</h2>
+
+                    <p>
+                        Find authors by name, expertise, or the articles they publish.
+                    </p>
+
+                </div>
+
+                <div class="authors-total">
+
+                    <span id="totalAuthors">0</span>
+
+                    <small>Authors Found</small>
+
+                </div>
+
+            </div>
+
+
+            <!-- SEARCH AND FILTER TOOLBAR -->
+            <div class="authors-toolbar">
+
+                <div class="authors-search-wrap">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                    <input type="search"
+                           id="authorSearch"
+                           placeholder="Search authors by name, bio, or expertise..."
+                           autocomplete="off"
+                           aria-label="Search authors">
+
+                    <button type="button"
+                            id="clearAuthorSearch"
+                            class="clear-search-btn"
+                            aria-label="Clear search"
+                            hidden>
+
+                        <i class="fa-solid fa-xmark"></i>
+
+                    </button>
+
+                </div>
+
+                <div class="authors-toolbar-actions">
+
+                    <!-- FILTERS -->
+                    <div class="authors-filter-group"
+                         role="group"
+                         aria-label="Filter authors">
+
+                        <button type="button"
+                                class="author-filter-btn active"
+                                data-filter="all">
+                            All Authors
+                        </button>
+
+                        <button type="button"
+                                class="author-filter-btn"
+                                data-filter="active">
+                            Active Writers
+                        </button>
+
+                        <button type="button"
+                                class="author-filter-btn"
+                                data-filter="published">
+                            Published Writers
+                        </button>
+
+                    </div>
+
+                    <!-- SORT -->
+                    <div class="authors-sort-wrap">
+
+                        <label for="authorSort">
+                            <i class="fa-solid fa-arrow-down-wide-short"></i>
+                        </label>
+
+                        <select id="authorSort" aria-label="Sort authors">
+
+                            <option value="name-asc">Name: A–Z</option>
+
+                            <option value="name-desc">Name: Z–A</option>
+
+                            <option value="posts-desc">Most Posts</option>
+
+                            <option value="posts-asc">Fewest Posts</option>
+
+                            <option value="newest">Newest Authors</option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ACTIVE FILTERS -->
+            <div class="authors-active-filters"
+                 id="authorsActiveFilters"
+                 hidden>
+
+                <div class="active-filter-info">
+
+                    <i class="fa-solid fa-filter"></i>
+
+                    <span>Filters applied</span>
+
+                </div>
+
+                <button type="button" id="resetAuthorFilters">
+
+                    Clear all
+
+                    <i class="fa-solid fa-xmark"></i>
+
+                </button>
+
+            </div>
+
+
+            <!-- AUTHORS GRID -->
+            <div class="authors-grid" id="authorsGrid">
+
+                <!-- LOADING SKELETONS -->
+                <div class="author-skeleton">
+
+                    <div class="skeleton-cover"></div>
+
+                    <div class="skeleton-avatar"></div>
+
+                    <div class="skeleton-line skeleton-name"></div>
+
+                    <div class="skeleton-line"></div>
+
+                    <div class="skeleton-line short"></div>
+
+                    <div class="skeleton-button"></div>
+
+                </div>
+
+                <div class="author-skeleton">
+
+                    <div class="skeleton-cover"></div>
+
+                    <div class="skeleton-avatar"></div>
+
+                    <div class="skeleton-line skeleton-name"></div>
+
+                    <div class="skeleton-line"></div>
+
+                    <div class="skeleton-line short"></div>
+
+                    <div class="skeleton-button"></div>
+
+                </div>
+
+                <div class="author-skeleton">
+
+                    <div class="skeleton-cover"></div>
+
+                    <div class="skeleton-avatar"></div>
+
+                    <div class="skeleton-line skeleton-name"></div>
+
+                    <div class="skeleton-line"></div>
+
+                    <div class="skeleton-line short"></div>
+
+                    <div class="skeleton-button"></div>
+
+                </div>
+
+            </div>
+
+
+            <!-- EMPTY STATE -->
+            <div class="authors-empty-state"
+                 id="authorsEmptyState"
+                 hidden>
+
+                <div class="empty-state-icon">
+
+                    <i class="fa-solid fa-user-group"></i>
+
+                </div>
+
+                <h3>No Authors Found</h3>
+
+                <p>
+                    We couldn't find any authors matching your search.
+                    Try another name or clear the filters.
+                </p>
+
+                <button type="button"
+                        class="btn btn-primary"
+                        id="emptyResetFilters">
+
+                    <i class="fa-solid fa-rotate-left"></i>
+
+                    Reset Filters
+
+                </button>
+
+            </div>
+
+
+            <!-- PAGINATION -->
+            <div class="authors-pagination"
+                 id="authorsPagination"
+                 hidden>
+
+                <button type="button"
+                        class="pagination-btn"
+                        id="authorsPrevPage"
+                        aria-label="Previous page">
+
+                    <i class="fa-solid fa-chevron-left"></i>
+
+                </button>
+
+                <div class="pagination-pages"
+                     id="authorsPaginationPages">
+                </div>
+
+                <button type="button"
+                        class="pagination-btn"
+                        id="authorsNextPage"
+                        aria-label="Next page">
+
+                    <i class="fa-solid fa-chevron-right"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         JOIN AUTHORS CTA
+    ====================================================== -->
+
+    <section class="authors-cta">
+
+        <div class="container">
+
+            <div class="authors-cta-inner">
+
+                <div class="authors-cta-icon">
+
+                    <i class="fa-solid fa-pen-nib"></i>
+
+                </div>
+
+                <div class="authors-cta-content">
+
+                    <span class="section-eyebrow">
+                        YOUR STORY MATTERS
+                    </span>
+
+                    <h2>Become a BlogHub Author</h2>
+
+                    <p>
+                        Share your knowledge, publish your ideas,
+                        and connect with readers through your writing.
+                    </p>
+
+                </div>
+
+                <a href="register.html" class="btn btn-primary">
+
+                    Start Writing
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- =========================================================
+     FOOTER
+========================================================= -->
+
+<footer class="site-footer">
+
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <!-- FOOTER BRAND -->
+            <div class="footer-brand">
+
+                <a href="index.html" class="site-logo">
+
+                    <i class="fa-solid fa-pen-nib"></i>
+
+                    <span>BlogHub</span>
+
+                </a>
+
+                <p>
+                    A modern blogging platform for readers,
+                    writers and creators.
+                </p>
+
+            </div>
+
+
+            <!-- EXPLORE -->
+            <div class="footer-column">
+
+                <h3>Explore</h3>
+
+                <a href="blog.html">Blogs</a>
+
+                <a href="category.html">Categories</a>
+
+                <a href="author.html">Authors</a>
+
+            </div>
+
+
+            <!-- ACCOUNT -->
+            <div class="footer-column">
+
+                <h3>Account</h3>
+
+                <a href="login.html">Sign In</a>
+
+                <a href="register.html">Create Account</a>
+
+                <a href="account.html">Account</a>
+
+            </div>
+
+
+            <!-- CREATE -->
+            <div class="footer-column">
+
+                <h3>Create</h3>
+
+                <a href="login.html">Start Writing</a>
+
+                <a href="about.html">About BlogHub</a>
+
+            </div>
+
+        </div>
+
+
+        <!-- FOOTER BOTTOM -->
+        <div class="footer-bottom">
+
+            <p>
+                © <span id="currentYear"></span>
+                BlogHub. All rights reserved.
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<!-- =========================================================
+     AUTHORS JAVASCRIPT
+========================================================= -->
+
+<script src="js/main.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/authors.js"></script>
+<script src="js/header-auth.js"></script>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+
+        const year = document.getElementById("currentYear");
+
+        if (year) {
+            year.textContent = new Date().getFullYear();
+        }
+
+    });
+</script>
+
+</body>
+</html>

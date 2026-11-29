@@ -1,0 +1,858 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Learn about BlogHub, our mission, vision, community, authors and blogging platform.">
+    <meta name="theme-color" content="#2563eb">
+
+    <title>About BlogHub</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:wght@600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Global CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Responsive CSS -->
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- About CSS -->
+    <link rel="stylesheet" href="css/about.css">
+</head>
+
+<body class="about-page">
+
+<!-- =========================================================
+     HEADER — SAME AS AUTHOR.HTML
+========================================================= -->
+
+<header class="site-header" id="siteHeader">
+
+    <div class="container header-container">
+
+        <!-- LOGO -->
+        <a href="index.html" class="site-logo">
+            <i class="fa-solid fa-pen-nib"></i>
+            <span>BlogHub</span>
+        </a>
+
+        <!-- DESKTOP NAVIGATION -->
+        <nav class="main-nav" id="mainNav">
+
+            <a href="index.html">Home</a>
+            <a href="blog.html">Blogs</a>
+            <a href="category.html">Categories</a>
+            <a href="author.html">Authors</a>
+            <a href="about.html" class="active">About</a>
+
+        </nav>
+
+        <!-- HEADER ACTIONS -->
+        <div class="header-actions">
+
+            <!-- THEME TOGGLE -->
+            <button type="button"
+                class="header-icon-btn"
+                id="themeToggle"
+                aria-label="Toggle theme"
+                title="Toggle theme">
+
+                <i class="fa-solid fa-moon"></i>
+            </button>
+
+            <!-- GUEST ACTIONS -->
+            <div class="guest-header-actions" id="guestHeaderActions">
+
+                <a href="login.html" class="header-login">
+                    Sign In
+                </a>
+
+                <a href="login.html" class="btn btn-primary header-write">
+                    Start Writing
+                </a>
+
+            </div>
+
+            <!-- LOGGED-IN USER -->
+            <div class="header-user" id="headerUser" style="display:none;">
+
+                <button type="button"
+                    class="header-user-btn"
+                    id="headerUserBtn"
+                    aria-expanded="false"
+                    aria-haspopup="true">
+
+                    <img id="headerUserAvatar"
+                        src="assets/images/default-avatar.png"
+                        alt="Profile">
+
+                    <span id="headerUserName">User</span>
+
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+
+                <!-- USER DROPDOWN -->
+                <div class="header-user-dropdown" id="headerUserDropdown">
+
+                    <div class="header-user-dropdown-info">
+
+                        <img id="headerDropdownAvatar"
+                            src="assets/images/default-avatar.png"
+                            alt="Profile">
+
+                        <div>
+                            <strong id="headerDropdownName">User</strong>
+                            <span id="headerDropdownRole">User</span>
+                        </div>
+
+                    </div>
+
+                    <div class="header-dropdown-divider"></div>
+
+                    <a href="#" id="headerProfileLink">
+                        <i class="fa-regular fa-user"></i>
+                        <span>My Profile</span>
+                    </a>
+
+                    <a href="#" id="headerDashboardLink">
+                        <i class="fa-solid fa-gauge-high"></i>
+                        <span>Dashboard</span>
+                    </a>
+
+                    <a href="account.html" id="headerAccountLink">
+                        <i class="fa-solid fa-gear"></i>
+                        <span>Account Settings</span>
+                    </a>
+
+                    <div class="header-dropdown-divider"></div>
+
+                    <button type="button" id="headerLogout" class="header-logout">
+                        <i class="fa-solid fa-right-from-bracket"></i>
+                        <span>Logout</span>
+                    </button>
+
+                </div>
+            </div>
+
+            <!-- MOBILE MENU -->
+            <button type="button"
+                class="mobile-menu-toggle"
+                id="mobileMenuToggle"
+                aria-label="Open menu"
+                aria-expanded="false">
+
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+        </div>
+    </div>
+
+    <!-- MOBILE NAVIGATION -->
+    <div class="mobile-nav" id="mobileNav">
+
+        <a href="index.html">Home</a>
+        <a href="blog.html">Blogs</a>
+        <a href="category.html">Categories</a>
+        <a href="author.html">Authors</a>
+        <a href="about.html" class="active">About</a>
+
+        <div class="mobile-nav-actions" id="mobileNavActions">
+
+            <a href="login.html" class="header-login mobile-guest-action">
+                Sign In
+            </a>
+
+            <a href="login.html" class="btn btn-primary mobile-guest-action">
+                Start Writing
+            </a>
+
+            <a href="user/profile.html"
+                class="btn btn-primary mobile-profile-action"
+                id="mobileProfileLink"
+                style="display:none;">
+                My Profile
+            </a>
+
+            <button type="button"
+                class="mobile-logout-action"
+                id="mobileLogout"
+                style="display:none;">
+                Logout
+            </button>
+
+        </div>
+    </div>
+
+</header>
+
+
+<!-- =========================================================
+     MAIN CONTENT — ABOUT BLOGHUB
+========================================================= -->
+
+<main>
+
+    <!-- HERO -->
+    <section class="about-hero">
+
+        <div class="container">
+
+            <div class="about-hero-content">
+
+                <span class="about-eyebrow">
+                    <i class="fa-solid fa-sparkles"></i>
+                    WELCOME TO BLOGHUB
+                </span>
+
+                <h1>
+                    Stories That Inspire.<br>
+                    <span>Ideas That Connect.</span>
+                </h1>
+
+                <p>
+                    BlogHub is a place where ideas become stories,
+                    writers share knowledge and readers discover
+                    something new every day.
+                </p>
+
+                <div class="about-hero-actions">
+
+                    <a href="blog.html" class="about-btn about-btn-primary">
+                        <i class="fa-solid fa-book-open"></i>
+                        Explore Blogs
+                    </a>
+
+                    <a href="#about-mission" class="about-btn about-btn-outline">
+                        Discover Our Story
+                        <i class="fa-solid fa-arrow-down"></i>
+                    </a>
+
+                </div>
+            </div>
+
+            <div class="about-hero-visual">
+
+                <div class="about-hero-icon">
+                    <i class="fa-solid fa-book-open-reader"></i>
+                </div>
+
+                <div class="about-floating-card about-float-one">
+                    <i class="fa-solid fa-pen-nib"></i>
+                    <span>Write Your Story</span>
+                </div>
+
+                <div class="about-floating-card about-float-two">
+                    <i class="fa-solid fa-lightbulb"></i>
+                    <span>Share Your Ideas</span>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- STATISTICS -->
+    <section class="about-stats-section" id="about-stats">
+
+        <div class="container">
+
+            <div class="about-section-heading">
+                <span class="about-eyebrow">BLOGHUB BY THE NUMBERS</span>
+                <h2>A Growing Community</h2>
+                <p>Explore the activity and growth of our blogging community.</p>
+            </div>
+
+            <div class="about-stats-grid">
+
+                <article class="about-stat-card">
+                    <div class="about-stat-icon">
+                        <i class="fa-solid fa-file-lines"></i>
+                    </div>
+                    <strong id="aboutTotalPosts">0</strong>
+                    <span>Published Posts</span>
+                </article>
+
+                <article class="about-stat-card">
+                    <div class="about-stat-icon">
+                        <i class="fa-solid fa-pen-nib"></i>
+                    </div>
+                    <strong id="aboutTotalAuthors">0</strong>
+                    <span>Authors</span>
+                </article>
+
+                <article class="about-stat-card">
+                    <div class="about-stat-icon">
+                        <i class="fa-solid fa-users"></i>
+                    </div>
+                    <strong id="aboutTotalReaders">0</strong>
+                    <span>Readers</span>
+                </article>
+
+                <article class="about-stat-card">
+                    <div class="about-stat-icon">
+                        <i class="fa-solid fa-layer-group"></i>
+                    </div>
+                    <strong id="aboutTotalCategories">0</strong>
+                    <span>Categories</span>
+                </article>
+
+                <article class="about-stat-card">
+                    <div class="about-stat-icon">
+                        <i class="fa-solid fa-comments"></i>
+                    </div>
+                    <strong id="aboutTotalComments">0</strong>
+                    <span>Comments</span>
+                </article>
+
+                <article class="about-stat-card">
+                    <div class="about-stat-icon">
+                        <i class="fa-solid fa-eye"></i>
+                    </div>
+                    <strong id="aboutTotalViews">0</strong>
+                    <span>Total Views</span>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- OUR STORY -->
+    <section class="about-story-section" id="about-story">
+
+        <div class="container about-story-container">
+
+            <div class="about-story-visual">
+                <div class="about-story-icon">
+                    <i class="fa-solid fa-book-open"></i>
+                </div>
+
+                <span class="about-story-badge">
+                    Ideas. Stories. Community.
+                </span>
+            </div>
+
+            <div class="about-story-content">
+
+                <span class="about-eyebrow">OUR STORY</span>
+
+                <h2>About BlogHub</h2>
+
+                <p>
+                    BlogHub is a blogging platform designed to bring
+                    writers and readers together in one place.
+                </p>
+
+                <p>
+                    Readers can explore articles, discover new topics,
+                    interact with authors and save content for later.
+                    Authors can create, manage and publish their own
+                    articles while building their audience.
+                </p>
+
+                <p>
+                    Our goal is to make sharing knowledge and discovering
+                    meaningful content simple, accessible and engaging.
+                </p>
+
+                <a href="blog.html" class="about-text-link">
+                    Explore the Blog
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- MISSION, VISION, VALUES -->
+    <section class="about-mvv-section" id="about-mission">
+
+        <div class="container">
+
+            <div class="about-section-heading">
+                <span class="about-eyebrow">WHAT DRIVES US</span>
+                <h2>Our Mission, Vision &amp; Values</h2>
+                <p>The principles behind our blogging community.</p>
+            </div>
+
+            <div class="about-mvv-grid">
+
+                <article class="about-mvv-card">
+                    <div class="about-mvv-icon">
+                        <i class="fa-solid fa-bullseye"></i>
+                    </div>
+                    <h3>Our Mission</h3>
+                    <p>
+                        To help people share ideas, publish meaningful
+                        content and discover useful knowledge.
+                    </p>
+                </article>
+
+                <article class="about-mvv-card">
+                    <div class="about-mvv-icon">
+                        <i class="fa-solid fa-eye"></i>
+                    </div>
+                    <h3>Our Vision</h3>
+                    <p>
+                        To build an engaging community where creativity,
+                        learning and thoughtful conversations thrive.
+                    </p>
+                </article>
+
+                <article class="about-mvv-card">
+                    <div class="about-mvv-icon">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+                    <h3>Our Values</h3>
+                    <p>
+                        Creativity, respect, transparency, learning
+                        and responsible content sharing.
+                    </p>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- FEATURES -->
+    <section class="about-features-section" id="about-features">
+
+        <div class="container">
+
+            <div class="about-section-heading">
+                <span class="about-eyebrow">THE BLOGHUB EXPERIENCE</span>
+                <h2>Everything You Need to Share Ideas</h2>
+                <p>Tools designed for readers, writers and community engagement.</p>
+            </div>
+
+            <div class="about-features-grid">
+
+                <article class="about-feature-card">
+                    <i class="fa-solid fa-pen-to-square"></i>
+                    <h3>Easy Publishing</h3>
+                    <p>Create, edit, save drafts and publish articles.</p>
+                </article>
+
+                <article class="about-feature-card">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <h3>Smart Discovery</h3>
+                    <p>Explore articles using search, categories and tags.</p>
+                </article>
+
+                <article class="about-feature-card">
+                    <i class="fa-solid fa-bookmark"></i>
+                    <h3>Bookmarks</h3>
+                    <p>Save interesting articles and revisit them later.</p>
+                </article>
+
+                <article class="about-feature-card">
+                    <i class="fa-solid fa-comments"></i>
+                    <h3>Community Interaction</h3>
+                    <p>Like posts, share ideas and join conversations.</p>
+                </article>
+
+                <article class="about-feature-card">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <h3>Author Analytics</h3>
+                    <p>Track article performance and audience engagement.</p>
+                </article>
+
+                <article class="about-feature-card">
+                    <i class="fa-solid fa-user-shield"></i>
+                    <h3>Account Management</h3>
+                    <p>Manage profiles, preferences and account settings.</p>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- HOW IT WORKS -->
+    <section class="about-how-section" id="about-how">
+
+        <div class="container">
+
+            <div class="about-section-heading">
+                <span class="about-eyebrow">GETTING STARTED</span>
+                <h2>How BlogHub Works</h2>
+                <p>Four simple steps to become part of the community.</p>
+            </div>
+
+            <div class="about-steps-grid">
+
+                <article class="about-step-card">
+                    <span class="about-step-number">01</span>
+                    <i class="fa-solid fa-user-plus"></i>
+                    <h3>Create an Account</h3>
+                    <p>Register as a Reader or Author.</p>
+                </article>
+
+                <article class="about-step-card">
+                    <span class="about-step-number">02</span>
+                    <i class="fa-solid fa-compass"></i>
+                    <h3>Explore Content</h3>
+                    <p>Discover articles and browse topics.</p>
+                </article>
+
+                <article class="about-step-card">
+                    <span class="about-step-number">03</span>
+                    <i class="fa-solid fa-comments"></i>
+                    <h3>Engage &amp; Connect</h3>
+                    <p>Like, comment, bookmark and share posts.</p>
+                </article>
+
+                <article class="about-step-card">
+                    <span class="about-step-number">04</span>
+                    <i class="fa-solid fa-feather-pointed"></i>
+                    <h3>Publish Your Ideas</h3>
+                    <p>Authors can create and publish articles.</p>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- AUTHORS -->
+    <section class="about-authors-section" id="about-authors">
+
+        <div class="container">
+
+            <div class="about-section-heading about-heading-with-action">
+
+                <div>
+                    <span class="about-eyebrow">OUR COMMUNITY</span>
+                    <h2>Meet Our Authors</h2>
+                    <p>Discover the people sharing ideas on BlogHub.</p>
+                </div>
+
+                <a href="author.html" class="about-btn about-btn-outline">
+                    Explore Authors
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+            <div class="about-authors-grid" id="aboutAuthorsGrid">
+
+                <div class="about-empty-state">
+                    <i class="fa-solid fa-users"></i>
+                    <h3>Discover Our Authors</h3>
+                    <p>Author profiles will appear here when available.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- FEATURED POSTS -->
+    <section class="about-posts-section" id="about-posts">
+
+        <div class="container">
+
+            <div class="about-section-heading about-heading-with-action">
+
+                <div>
+                    <span class="about-eyebrow">FROM OUR BLOG</span>
+                    <h2>Featured Articles</h2>
+                    <p>Explore interesting stories from our community.</p>
+                </div>
+
+                <a href="blog.html" class="about-btn about-btn-outline">
+                    View All Blogs
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+            <div class="about-posts-grid" id="aboutFeaturedPosts">
+
+                <div class="about-empty-state">
+                    <i class="fa-solid fa-file-lines"></i>
+                    <h3>Explore Our Articles</h3>
+                    <p>Published articles will appear here.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- COMMUNITY -->
+    <section class="about-community-section" id="about-community">
+
+        <div class="container">
+
+            <div class="about-section-heading">
+                <span class="about-eyebrow">OUR COMMUNITY</span>
+                <h2>A Community Built on Respect</h2>
+                <p>
+                    We encourage meaningful conversations and responsible
+                    sharing of ideas.
+                </p>
+            </div>
+
+            <div class="about-community-grid">
+
+                <article class="about-community-card">
+                    <i class="fa-solid fa-handshake-angle"></i>
+                    <h3>Respect Everyone</h3>
+                    <p>Keep discussions respectful and welcoming.</p>
+                </article>
+
+                <article class="about-community-card">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <h3>Responsible Sharing</h3>
+                    <p>Share content responsibly and respect ownership.</p>
+                </article>
+
+                <article class="about-community-card">
+                    <i class="fa-solid fa-flag"></i>
+                    <h3>Community Guidelines</h3>
+                    <p>Help maintain a positive and constructive space.</p>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- FAQ -->
+    <section class="about-faq-section" id="about-faq">
+
+        <div class="container">
+
+            <div class="about-section-heading">
+                <span class="about-eyebrow">NEED HELP?</span>
+                <h2>Frequently Asked Questions</h2>
+                <p>Find answers to common questions about BlogHub.</p>
+            </div>
+
+            <div class="about-faq-list">
+
+                <details class="about-faq-item">
+                    <summary>What is BlogHub?</summary>
+                    <p>
+                        BlogHub is a blogging platform where readers
+                        discover articles and authors publish their ideas.
+                    </p>
+                </details>
+
+                <details class="about-faq-item">
+                    <summary>How do I create an account?</summary>
+                    <p>
+                        Visit the registration page and choose the
+                        appropriate account type to get started.
+                    </p>
+                </details>
+
+                <details class="about-faq-item">
+                    <summary>How can I become an Author?</summary>
+                    <p>
+                        Register with the Author role to create and
+                        publish your own articles.
+                    </p>
+                </details>
+
+                <details class="about-faq-item">
+                    <summary>Can Readers publish posts?</summary>
+                    <p>
+                        Readers can explore content and interact with
+                        articles. Publishing is available to Authors.
+                    </p>
+                </details>
+
+                <details class="about-faq-item">
+                    <summary>How do I bookmark an article?</summary>
+                    <p>
+                        Use the bookmark option on an article to save
+                        it for later access.
+                    </p>
+                </details>
+
+                <details class="about-faq-item">
+                    <summary>How can I contact support?</summary>
+                    <p>
+                        Use the Contact Us section below to reach the
+                        BlogHub support team.
+                    </p>
+                </details>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- NEWSLETTER -->
+    <section class="about-newsletter-section" id="about-newsletter">
+
+        <div class="container about-newsletter-container">
+
+            <div class="about-newsletter-content">
+                <span class="about-eyebrow">STAY CONNECTED</span>
+                <h2>Never Miss a Great Story</h2>
+                <p>
+                    Stay connected with BlogHub and discover fresh ideas
+                    and articles from our community.
+                </p>
+            </div>
+
+            <form class="about-newsletter-form" id="aboutNewsletterForm">
+
+                <label for="aboutNewsletterEmail">Email Address</label>
+
+                <div class="about-newsletter-input">
+
+                    <input type="email"
+                        id="aboutNewsletterEmail"
+                        placeholder="Enter your email address"
+                        autocomplete="email"
+                        required>
+
+                    <button type="submit">
+                        Subscribe
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                </div>
+
+                <p id="aboutNewsletterMessage" aria-live="polite"></p>
+
+                <small>
+                    By subscribing, you agree to receive BlogHub updates.
+                </small>
+
+            </form>
+        </div>
+    </section>
+
+
+    <!-- CONTACT -->
+    <section class="about-contact-section" id="about-contact">
+
+        <div class="container about-contact-container">
+
+            <div class="about-contact-content">
+                <span class="about-eyebrow">LET'S CONNECT</span>
+                <h2>Have a Question?</h2>
+                <p>
+                    We'd love to hear from you. Reach out for support,
+                    feedback or general inquiries.
+                </p>
+            </div>
+
+            <div class="about-contact-actions">
+
+                <a href="mailto:support@bloghub.com"
+                    class="about-btn about-btn-primary">
+                    <i class="fa-solid fa-envelope"></i>
+                    Contact Support
+                </a>
+
+                <a href="blog.html" class="about-btn about-btn-outline">
+                    Explore BlogHub
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+</main>
+
+
+<!-- =========================================================
+     FOOTER — SAME PUBLIC WEBSITE STYLE
+========================================================= -->
+
+<footer class="site-footer">
+
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="site-logo">
+                    <i class="fa-solid fa-pen-nib"></i>
+                    <span>BlogHub</span>
+                </a>
+
+                <p>
+                    A modern blogging platform for readers,
+                    writers and creators.
+                </p>
+
+            </div>
+
+            <div class="footer-column">
+                <h3>Explore</h3>
+                <a href="blog.html">Blogs</a>
+                <a href="category.html">Categories</a>
+                <a href="author.html">Authors</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>Account</h3>
+                <a href="login.html">Sign In</a>
+                <a href="register.html">Create Account</a>
+                <a href="account.html">Account</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>Discover</h3>
+                <a href="about.html">About BlogHub</a>
+                <a href="blog.html">Explore Articles</a>
+                <a href="mailto:support@bloghub.com">Contact Support</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>
+                © <span id="currentYear"></span>
+                BlogHub. All rights reserved.
+            </p>
+        </div>
+
+    </div>
+</footer>
+
+
+<!-- =========================================================
+     JAVASCRIPT
+========================================================= -->
+
+<script src="js/main.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/header-auth.js"></script>
+<script src="js/about.js"></script>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const year = document.getElementById("currentYear");
+
+        if (year) {
+            year.textContent = new Date().getFullYear();
+        }
+    });
+</script>
+
+</body>
+</html>
